@@ -2,8 +2,8 @@
   "allow_segment_interaction": 1,
   "answer_type": "normal",
   "author": {
-    "avatar_url": "https://pic1.zhimg.com/v2-d571786b77078321f5f6ef92f4967877_l.jpg?source=2c26e567",
-    "avatar_url_template": "https://picx.zhimg.com/v2-d571786b77078321f5f6ef92f4967877.jpg?source=2c26e567",
+    "avatar_url": "https://picx.zhimg.com/v2-9796ebe52ff0c65c579f5fd38297bab8_l.jpg?source=2c26e567",
+    "avatar_url_template": "https://picx.zhimg.com/v2-9796ebe52ff0c65c579f5fd38297bab8.jpg?source=2c26e567",
     "badge": [
       {
         "description": "信息技术行业 算法工程师",
@@ -15,18 +15,18 @@
       "detail_badges": [
         {
           "badge_status": "passed",
-          "description": "知势榜教育校园领域影响力榜答主",
+          "description": "知势榜教育校园领域影响力榜上榜答主",
           "detail_type": "super_activity",
-          "icon": "https://pica.zhimg.com/v2-4a07bc69c4bb04444721f35b32125c75_l.png?source=32738c0c",
+          "icon": "https://picx.zhimg.com/v2-4a07bc69c4bb04444721f35b32125c75_l.png?source=32738c0c",
           "night_icon": "https://picx.zhimg.com/v2-4a07bc69c4bb04444721f35b32125c75_l.png?source=32738c0c",
           "sources": [
             {
               "avatar_path": "",
               "avatar_url": "",
               "description": "",
-              "id": "27",
-              "name": "知势榜8月",
-              "priority": 27,
+              "id": "31",
+              "name": "知势榜10月",
+              "priority": 31,
               "token": "",
               "type": "content_potential_category",
               "url": ""
@@ -41,7 +41,7 @@
           "description": "信息技术行业 算法工程师",
           "detail_type": "identity_people",
           "icon": "https://picx.zhimg.com/v2-2ddc5cc683982648f6f123616fb4ec09_l.png?source=32738c0c",
-          "night_icon": "https://pica.zhimg.com/v2-2ddc5cc683982648f6f123616fb4ec09_l.png?source=32738c0c",
+          "night_icon": "https://picx.zhimg.com/v2-2ddc5cc683982648f6f123616fb4ec09_l.png?source=32738c0c",
           "sources": [],
           "title": "已认证的个人",
           "type": "identity",
@@ -52,7 +52,7 @@
       "merged_badges": [
         {
           "badge_status": "passed",
-          "description": "知势榜教育校园领域影响力榜答主",
+          "description": "知势榜教育校园领域影响力榜上榜答主",
           "detail_type": "best",
           "icon": "",
           "night_icon": "",
@@ -73,8 +73,8 @@
           "url": "https://zhuanlan.zhihu.com/p/96956163"
         }
       ],
-      "night_icon": "https://pic1.zhimg.com/v2-27bfcba90e66db79ce8768ab807e017e_l.png?source=32738c0c",
-      "title": "知势榜教育校园领域影响力榜答主"
+      "night_icon": "https://picx.zhimg.com/v2-27bfcba90e66db79ce8768ab807e017e_l.png?source=32738c0c",
+      "title": "知势榜教育校园领域影响力榜上榜答主"
     },
     "gender": -1,
     "headline": "学校≠教育≠技能；文凭溢价=80%信号传递+20%人力资本",
@@ -104,12 +104,11 @@
   "force_login_when_click_read_more": false,
   "id": "124326316585",
   "is_collapsed": false,
-  "is_contain_ai_content": false,
   "is_copyable": true,
   "is_jump_native": false,
   "link_card_info": {
-    "https://zhuanlan.zhihu.com/p/16601875270": "{\"card_type\":\"card_1\",\"display\":{\"title\":\"第二章 学习的科学\",\"card_open_url\":\"https://zhuanlan.zhihu.com/p/16601875270\",\"desc\":\"286 赞同 · 22 评论 \\u003ca class=\\\"tag type_a\\\"\\u003e文章\\u003c/a\\u003e\",\"content\":\"\\u003ca class=\\\"text normal/bold\\\" data-color=\\\"#444444\\\" data-night-color=\\\"#D3D3D3\\\"\\u003eThoughts Memo:\\u003c/a\\u003e ⠀⠀⠀ 摘要：Math Academy 利用循证认知学习策略，包括主动学习、刻意练习、精熟学习、最小化认知负荷、培养自动性、递进式学习、避免干扰、间隔重复（分散练习）、交错练习、测试效应（提取练习）和游戏化。这些方法以数十年的研究为后盾，但它们与传统的教育实践相抵触，后者常因对学习的方便误解而顽固不化。通过系统地应用这些策略，Math Academy 将学生的学习速度提高了 4 倍，这意味着认真的学生在相同的时间内学习…\",\"image\":{\"image_url\":\"https://pic1.zhimg.com/v2-f42336a22edaf351d466055d7f551f0f_r.jpg?source=172ae18b\",\"ratio\":1,\"is_video\":false},\"bg_type\":\"dark\"},\"source\":{\"content_type\":\"ARTICLE\",\"content_id\":\"16601875270\"},\"za_data\":{\"attach_info\":\"\"}}",
-    "https://zhuanlan.zhihu.com/p/28954028250": "{\"card_type\":\"card_1\",\"display\":{\"title\":\"第十三章 精熟学习\",\"card_open_url\":\"https://zhuanlan.zhihu.com/p/28954028250\",\"desc\":\"68 赞同 · 9 评论 \\u003ca class=\\\"tag type_a\\\"\\u003e文章\\u003c/a\\u003e\",\"content\":\"\\u003ca class=\\\"text normal/bold\\\" data-color=\\\"#444444\\\" data-night-color=\\\"#D3D3D3\\\"\\u003eThoughts Memo:\\u003c/a\\u003e ⠀⠀⠀ 摘要：Math Academy 将课程组织为知识图谱，从而可以精准追踪主题间的前置关系，进而能够实现精熟学习。精熟学习要求学生在学习新主题之前必须熟练掌握前置知识。尽管非常粗略的精熟学习方法都能显著提升学生的学习效果，但这种方法与传统教学格格不入，且提高了对老师的教学要求，因而难以普及。Math Academy 实现了更细致的精熟学习，这需要针对学生进行定制化教学，而这只能通过一对一教学来实现。精熟学习未被…\",\"image\":{\"image_url\":\"https://picx.zhimg.com/v2-0bf3ae655b90f6b201638645dd60d2b4_r.jpg?source=172ae18b\",\"ratio\":1,\"is_video\":false},\"bg_type\":\"dark\"},\"source\":{\"content_type\":\"ARTICLE\",\"content_id\":\"28954028250\"},\"za_data\":{\"attach_info\":\"\"}}"
+    "https://zhuanlan.zhihu.com/p/16601875270": "{\"card_type\":\"card_1\",\"display\":{\"title\":\"第二章 学习的科学\",\"card_open_url\":\"https://zhuanlan.zhihu.com/p/16601875270\",\"desc\":\"335 赞同 · 22 评论 \\u003ca class=\\\"tag type_a\\\"\\u003e文章\\u003c/a\\u003e\",\"content\":\"\\u003ca class=\\\"text normal/bold\\\" data-color=\\\"#444444\\\" data-night-color=\\\"#D3D3D3\\\"\\u003eThoughts Memo:\\u003c/a\\u003e ⠀⠀⠀ 摘要：Math Academy 利用循证认知学习策略，包括主动学习、刻意练习、精熟学习、最小化认知负荷、培养自动性、递进式学习、避免干扰、间隔重复（分散练习）、交错练习、测试效应（提取练习）和游戏化。这些方法以数十年的研究为后盾，但它们与传统的教育实践相抵触，后者常因对学习的方便误解而顽固不化。通过系统地应用这些策略，Math Academy 将学生的学习速度提高了 4 倍，这意味着认真的学生在相同的时间内学习…\",\"image\":{\"image_url\":\"https://picx.zhimg.com/v2-f42336a22edaf351d466055d7f551f0f_r.jpg?source=172ae18b\",\"ratio\":1,\"is_video\":false},\"bg_type\":\"dark\"},\"source\":{\"content_type\":\"ARTICLE\",\"content_id\":\"16601875270\"},\"za_data\":{\"attach_info\":\"\"}}",
+    "https://zhuanlan.zhihu.com/p/28954028250": "{\"card_type\":\"card_1\",\"display\":{\"title\":\"第十三章 精熟学习\",\"card_open_url\":\"https://zhuanlan.zhihu.com/p/28954028250\",\"desc\":\"71 赞同 · 10 评论 \\u003ca class=\\\"tag type_a\\\"\\u003e文章\\u003c/a\\u003e\",\"content\":\"\\u003ca class=\\\"text normal/bold\\\" data-color=\\\"#444444\\\" data-night-color=\\\"#D3D3D3\\\"\\u003eThoughts Memo:\\u003c/a\\u003e ⠀⠀⠀ 摘要：Math Academy 将课程组织为知识图谱，从而可以精准追踪主题间的前置关系，进而能够实现精熟学习。精熟学习要求学生在学习新主题之前必须熟练掌握前置知识。尽管非常粗略的精熟学习方法都能显著提升学生的学习效果，但这种方法与传统教学格格不入，且提高了对老师的教学要求，因而难以普及。Math Academy 实现了更细致的精熟学习，这需要针对学生进行定制化教学，而这只能通过一对一教学来实现。精熟学习未被…\",\"image\":{\"image_url\":\"https://pic1.zhimg.com/v2-0bf3ae655b90f6b201638645dd60d2b4_r.jpg?source=172ae18b\",\"ratio\":1,\"is_video\":false},\"bg_type\":\"dark\"},\"source\":{\"content_type\":\"ARTICLE\",\"content_id\":\"28954028250\"},\"za_data\":{\"attach_info\":\"\"}}"
   },
   "podcast_audio_enter": {
     "action_url": "zhihu://podcast/audio_player/11647792009?contentId=124326316585&contentType=answer&subType=&entrance=detail_page",
@@ -135,5 +134,5 @@
   "type": "answer",
   "updated_time": 1741944431,
   "url": "https://www.zhihu.com/api/v4/answers/124326316585",
-  "voteup_count": 207
+  "voteup_count": 210
 }

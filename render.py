@@ -3,16 +3,30 @@ import re
 from pathlib import Path
 from datetime import datetime
 from html import escape
+from urllib.parse import urlsplit
 from tqdm import tqdm
+
+from references import References, archive_id, write_reference_assets
+from theme import THEME_HEAD_SNIPPET, THEME_SWITCHER_HTML, write_theme_assets
 from feedgen.feed import FeedGenerator
 import zoneinfo
 from bs4 import BeautifulSoup
 
 
 BASE_URL = "https://l-m-sherlock.github.io/ZhiHuArchive"
+AUTHOR_PROFILE_URLS = {
+    "4c592f496dc33822b560b382907ff1d0": "https://www.zhihu.com/people/L.M.Sherlock",
+    "3c9990a12cdbcd92e20b1387b160f0a3": "https://www.zhihu.com/people/JarrettYe",
+}
 
-article_ids = [file.stem for file in Path("./article").glob("*.json")]
-answer_ids = [file.stem for file in Path("./answer").glob("*.json")]
+with open("restorations.json", "r", encoding="utf-8") as f:
+    restorations_data = json.load(f)
+
+with open("question_locks.json", "r", encoding="utf-8") as f:
+    locked_questions = set(json.load(f))
+
+article_ids = {file.stem for file in Path("./article").glob("*.json")}
+answer_ids = {file.stem for file in Path("./answer").glob("*.json")}
 
 fg = FeedGenerator()
 fg.id(f"{BASE_URL}/feed.xml")
@@ -52,7 +66,14 @@ def add_item(data, full_html):
 
 
 def replace_url(url: str) -> str:
-    _id = url.split("/")[-1]
+    for prefix in ("ttps://", "htps://", "ihttps://"):
+        if url.startswith(prefix):
+            url = "https://" + url[len(prefix) :]
+            break
+    author_url = normalize_author_url(url)
+    if author_url in AUTHOR_PROFILE_URLS.values():
+        return author_url
+    _id = archive_id(url)
     if _id in article_ids or _id in answer_ids:
         return f"./{_id}.html"
     return url
@@ -149,6 +170,55 @@ def html_attr(value: str) -> str:
     return escape(str(value or ""), quote=True)
 
 
+def apply_archival_restoration(content: str, restoration: dict | None) -> str:
+    if not restoration:
+        return content
+
+    soup = BeautifulSoup(content, "html.parser")
+    for operation in restoration.get("operations", []):
+        after_text = clean_text(operation.get("after_text", ""))
+        anchor = next(
+            (
+                element
+                for element in soup.find_all(operation.get("after_tag", "p"))
+                if clean_text(element.get_text(" ", strip=True)) == after_text
+            ),
+            None,
+        )
+        if anchor is None:
+            raise ValueError(f"Restoration anchor not found: {after_text}")
+
+        if operation.get("remove_following_empty_paragraphs"):
+            sibling = anchor.find_next_sibling()
+            while sibling and sibling.name == "p" and not clean_text(
+                sibling.get_text(" ", strip=True)
+            ):
+                next_sibling = sibling.find_next_sibling()
+                sibling.decompose()
+                sibling = next_sibling
+
+        fragment = BeautifulSoup(operation["html"], "html.parser")
+        insertion_point = anchor
+        for node in list(fragment.contents):
+            insertion_point.insert_after(node)
+            insertion_point = node
+        if operation.get("replace_anchor"):
+            anchor.decompose()
+
+    return str(soup)
+
+
+def archival_restoration_notice(restoration: dict | None) -> str:
+    if not restoration:
+        return ""
+    label = html_attr(restoration.get("label", "edited"))
+    notice = html_attr(restoration.get("notice", ""))
+    return (
+        '<aside class="archive-restoration-notice" data-pagefind-ignore>'
+        f"<strong>{label}</strong><p>{notice}</p></aside>"
+    )
+
+
 def schema_datetime(timestamp: int) -> str:
     return datetime.fromtimestamp(
         timestamp,
@@ -200,6 +270,11 @@ def json_ld_script(schema: dict) -> str:
 def normalize_author_url(url: str) -> str:
     if not url:
         return ""
+    parsed = urlsplit(url)
+    if parsed.netloc in ("", "api.zhihu.com", "www.zhihu.com"):
+        match = re.fullmatch(r"/(?:api/v4/)?people/([^/]+)/?", parsed.path)
+        if match and match[1] in AUTHOR_PROFILE_URLS:
+            return AUTHOR_PROFILE_URLS[match[1]]
     prefix_map = {
         "https://api.zhihu.com/people/": "https://www.zhihu.com/people/",
         "https://www.zhihu.com/api/v4/people/": "https://www.zhihu.com/people/",
@@ -214,29 +289,10 @@ def normalize_author_url(url: str) -> str:
     return url
 
 
-def extract_reference(html: str) -> str:
-    # Parse HTML with BeautifulSoup
-    soup = BeautifulSoup(html, "html.parser")
-    references = {}
+references = References(Path("."))
 
-    # Find all sup elements and collect references
-    for sup in soup.find_all("sup"):
-        text = sup.get("data-text")
-        url = sup.get("data-url")
-        numero = sup.get("data-numero")
 
-        if text and url and numero:
-            references[numero] = {"text": text, "url": replace_url(url)}
-
-    # Generate reference list if any references were found
-    if references:
-        reference_list = [
-            f'{index}. {ref["text"]} <a href="{ref["url"]}" target="_blank" rel="noopener noreferrer">{ref["url"]}</a>'
-            for index, ref in sorted(references.items(), key=lambda item: int(item[0]))
-        ]
-        return f'<hr><section data-pagefind-ignore><h2>参考</h2>{"<br>".join(reference_list)}</section>'
-
-    return ""
+READING_HEAD = THEME_HEAD_SNIPPET + write_reference_assets(Path("html"))
 
 
 # Create HTML template
@@ -315,6 +371,8 @@ article_template = """<!DOCTYPE html>
         a[data-draft-type="link-card"] {
             display: block;
             border-bottom: none;
+            text-decoration: underline;
+            text-decoration-color: rgba(37, 99, 235, 0.3);
             padding: 0;
             background: none;
         }
@@ -325,10 +383,30 @@ article_template = """<!DOCTYPE html>
             display: block;
             text-align: center;
         }
+        .archive-restoration-notice {
+            margin: 1.25em 0;
+            padding: 0.75em 1em;
+            border-left: 4px solid #ea580c;
+            background: #fff7ed;
+            color: #7c2d12;
+        }
+        .archive-restoration-notice p {
+            margin: 0.35em 0 0;
+        }
+        .archive-restored-content {
+            padding-left: 0.85em;
+            border-left: 4px solid #f97316;
+            background: #fff7ed;
+        }
     </style>
+    ${"theme_head"}
 </head>
 <body style="max-width: 1000px; margin: 0 auto; padding: 0 1em 0 1em;" class="yue">
-    <p data-pagefind-ignore><a href="./">← 返回目录</a></p>
+<div class="ref-track"><div class="ref-source">
+    <div class="top-bar" data-pagefind-ignore>
+        <p class="top-bar-link"><a href="./">← 返回目录</a></p>
+        ${"theme_switcher"}
+    </div>
     <hr>
     <header>
         <img class="origin_image" src="${"image_url"}"/>
@@ -346,7 +424,9 @@ article_template = """<!DOCTYPE html>
         <p rel="stats"style="color: #999; font-size: 0.9em;">${"voteup_count"} 👍 / ${"comment_count"} 💬</p>
     </header>
     <article data-pagefind-body>
+        ${"archive_notice"}
         ${"content"}
+        ${"backlinks"}
         ${"reference"}
         <hr>
         <div class="column" style="margin: 1em 0; padding: 0.5em 1em; border: 2px solid #999; border-radius: 5px;" data-pagefind-ignore>
@@ -377,6 +457,7 @@ article_template = """<!DOCTYPE html>
             crossorigin="anonymous"
             async>
     </script>
+</div></div>
 </body>
 </html>"""
 
@@ -385,6 +466,7 @@ rss_article_template = """<main>
     <img class="origin_image" src="${"image_url"}"/>
 </header>
 <article>
+    ${"archive_notice"}
     ${"content"}
     ${"reference"}
 </article>
@@ -394,7 +476,11 @@ rss_article_template = """<main>
 </main>"""
 
 
-def fill_article_template(data: dict, is_rss: bool = False) -> str:
+def fill_article_template(
+    data: dict,
+    restoration: dict | None = None,
+    is_rss: bool = False,
+) -> str:
     template = rss_article_template if is_rss else article_template
     archive_url_value = archive_url(file.stem)
     source_url_value = source_url(data, file.stem)
@@ -419,6 +505,8 @@ def fill_article_template(data: dict, is_rss: bool = False) -> str:
     )
     return (
         template.replace('${"title"}', html_attr(title))
+        .replace('${"theme_head"}', READING_HEAD)
+        .replace('${"theme_switcher"}', THEME_SWITCHER_HTML)
         .replace('${"archive_url"}', html_attr(archive_url_value))
         .replace('${"source_url"}', html_attr(source_url_value))
         .replace('${"meta_description"}', html_attr(meta_description))
@@ -433,8 +521,10 @@ def fill_article_template(data: dict, is_rss: bool = False) -> str:
         .replace('${"created_time_formatted"}', html_attr(created_time_formatted))
         .replace('${"voteup_count"}', str(data["voteup_count"]))
         .replace('${"comment_count"}', str(data["comment_count"]))
+        .replace('${"archive_notice"}', archival_restoration_notice(restoration))
         .replace('${"content"}', data["content"])
-        .replace('${"reference"}', extract_reference(data["content"]))
+        .replace('${"backlinks"}', "" if is_rss else references.backlinks(file.stem))
+        .replace('${"reference"}', references.section(data["content"], is_rss))
         .replace(
             '${"column_title"}',
             html_attr(data.get("column", {}).get("title", "无")),
@@ -448,6 +538,17 @@ def fill_article_template(data: dict, is_rss: bool = False) -> str:
 
 
 Path("html").mkdir(exist_ok=True)
+write_theme_assets(Path("html"))
+
+# Build the reverse link index before rendering either kind of page.
+for folder, prefix in (("article", "p"), ("answer", "answer")):
+    for path in tqdm(sorted(Path(folder).glob("*.json")), desc=f"Indexing {folder}"):
+        record = json.loads(path.read_text(encoding="utf-8"))
+        if "error" not in record:
+            restored = restorations_data.get(f"/{prefix}/{path.stem}")
+            references.index_page(
+                path.stem, record, apply_archival_restoration(record["content"], restored)
+            )
 
 for file in tqdm(list(Path("article").glob("*.json"))):
     with open(file, "r", encoding="utf-8") as f:
@@ -458,20 +559,32 @@ for file in tqdm(list(Path("article").glob("*.json"))):
     created_time_str = created_time.isoformat()
     created_time_formatted = created_time.strftime("%Y年%m月%d日")
 
-    data["content"] = process_content(data["content"])
+    restoration = restorations_data.get(f"/p/{file.stem}")
+    data["content"] = process_content(
+        apply_archival_restoration(data["content"], restoration)
+    )
 
     # Prepare the HTML content
-    html_content = fill_article_template(data)
+    html_content = fill_article_template(data, restoration=restoration)
     # Write the rendered HTML to file
     output_file = Path("html") / f"{file.stem}.html"
     with open(output_file, "w", encoding="utf-8") as f:
         f.write(html_content)
 
-    rss_content = fill_article_template(data, is_rss=True)
+    rss_content = fill_article_template(data, restoration=restoration, is_rss=True)
 
     add_item(data, rss_content)
 
-question_template = """<div style="margin: 0; padding: 0.5em 1em; border-left: 4px solid #999; font-size: 0.86em; background: #f9f9f9;">
+question_template = """<div class="question-detail-box">
+<h2>问题描述</h2>
+<div class="question-detail-body">
+${"question"}
+</div>
+<button type="button" class="question-detail-toggle" hidden aria-expanded="false" data-pagefind-ignore>展开全部问题描述</button>
+</div>
+<hr>"""
+
+rss_question_template = """<div style="margin: 0; padding: 0.5em 1em; border-left: 4px solid #999; font-size: 0.86em; background: #f9f9f9;">
 <h2>问题描述</h2>
 ${"question"}
 </div>
@@ -548,6 +661,8 @@ answer_template = """<!DOCTYPE html>
         a[data-draft-type="link-card"] {
            display: block;
            border-bottom: none;
+           text-decoration: underline;
+           text-decoration-color: rgba(37, 99, 235, 0.3);
            padding: 0;
            background: none;
         }
@@ -558,10 +673,74 @@ answer_template = """<!DOCTYPE html>
             display: block;
             text-align: center;
         }
+        .archive-restoration-notice {
+            margin: 1.25em 0;
+            padding: 0.75em 1em;
+            border-left: 4px solid #ea580c;
+            background: #fff7ed;
+            color: #7c2d12;
+        }
+        .archive-restoration-notice p {
+            margin: 0.35em 0 0;
+        }
+        .archive-restored-content {
+            padding-left: 0.85em;
+            border-left: 4px solid #f97316;
+            background: #fff7ed;
+        }
+        .question-detail-box {
+            margin: 0;
+            padding: 0.5em 1em;
+            border-left: 4px solid #999;
+            font-size: 0.86em;
+            background: #f9f9f9;
+        }
+        .question-detail-body {
+            position: relative;
+        }
+        .question-detail-body.is-collapsed {
+            max-height: 220px;
+            overflow: hidden;
+        }
+        .question-detail-body.is-collapsed::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            height: 64px;
+            background: linear-gradient(to bottom, rgba(249, 249, 249, 0), #f9f9f9);
+            pointer-events: none;
+        }
+        .question-detail-toggle {
+            display: inline-block;
+            margin-top: 0.6em;
+            padding: 0.25em 0.75em;
+            border: 1px solid #d1d5db;
+            border-radius: 6px;
+            background: #ffffff;
+            color: #2563eb;
+            font-size: 0.92em;
+            cursor: pointer;
+            transition: border-color 0.15s ease, background-color 0.15s ease, color 0.15s ease;
+        }
+        .question-detail-toggle:hover {
+            border-color: #93c5fd;
+            background: #eff6ff;
+            color: #1d4ed8;
+        }
+        .question-detail-toggle[hidden] {
+            display: none;
+        }
     </style>
+    ${"theme_head"}
 </head>
 <body style="max-width: 1000px; margin: 0 auto; padding: 0 1em 0 1em;" class="yue">
-    <p data-pagefind-ignore><a href="./">← 返回目录</a></p>
+<div class="ref-track"><div class="ref-source">
+    <div class="top-bar" data-pagefind-ignore>
+        <p class="top-bar-link"><a href="./">← 返回目录</a></p>
+        ${"theme_switcher"}
+    </div>
     <hr>
     <header>
         <h1><a href="${"source_url"}" target="_blank" rel="noopener noreferrer">${"title"}</a></h1>
@@ -579,7 +758,9 @@ answer_template = """<!DOCTYPE html>
     </header>
     <article data-pagefind-body>
         ${"question"}
+        ${"archive_notice"}
         ${"content"}
+        ${"backlinks"}
         ${"reference"}
         <hr>
         <p data-pagefind-ignore><a href="./">← 返回目录</a></p>
@@ -605,12 +786,61 @@ answer_template = """<!DOCTYPE html>
             crossorigin="anonymous"
             async>
     </script>
+    <script>
+        (function () {
+            const box = document.querySelector(".question-detail-box");
+            if (!box) return;
+            const body = box.querySelector(".question-detail-body");
+            const btn = box.querySelector(".question-detail-toggle");
+            if (!body || !btn) return;
+            const maxCollapsedHeight = 220;
+            let userExpanded = false;
+
+            const syncState = () => {
+                const isOverflowing = body.scrollHeight > maxCollapsedHeight + 8;
+                if (!isOverflowing) {
+                    body.classList.remove("is-collapsed");
+                    btn.hidden = true;
+                    btn.setAttribute("aria-expanded", "true");
+                    return;
+                }
+                btn.hidden = false;
+                if (userExpanded) {
+                    body.classList.remove("is-collapsed");
+                    btn.textContent = "收起问题描述";
+                    btn.setAttribute("aria-expanded", "true");
+                } else {
+                    body.classList.add("is-collapsed");
+                    btn.textContent = "展开全部问题描述";
+                    btn.setAttribute("aria-expanded", "false");
+                }
+            };
+
+            btn.addEventListener("click", () => {
+                userExpanded = !userExpanded;
+                syncState();
+            });
+
+            body.querySelectorAll("img").forEach((img) => {
+                if (!img.complete) {
+                    img.addEventListener("load", syncState);
+                    img.addEventListener("error", syncState);
+                }
+            });
+
+            window.addEventListener("load", syncState);
+            window.addEventListener("resize", syncState);
+            syncState();
+        })();
+    </script>
+</div></div>
 </body>
 </html>"""
 
 rss_answer_template = """<main>
 <article>
     ${"question"}
+    ${"archive_notice"}
     ${"content"}
     ${"reference"}
 </article>
@@ -629,14 +859,25 @@ rss_answer_template = """<main>
 </main>"""
 
 
-def fill_answer_template(data: dict, is_rss: bool = False) -> str:
+def fill_answer_template(
+    data: dict,
+    restoration: dict | None = None,
+    is_rss: bool = False,
+) -> str:
     template = rss_answer_template if is_rss else answer_template
     question_detail = data["question"].get("detail", "")
     question_block = ""
     if question_detail and question_detail.strip():
-        question_block = question_template.replace(
+        q_tmpl = rss_question_template if is_rss else question_template
+        question_block = q_tmpl.replace(
             '${"question"}',
             process_content(question_detail),
+        )
+    if str(data["question"].get("id", "")) in locked_questions:
+        question_block += (
+            '<aside class="archive-lock-notice" data-pagefind-ignore>'
+            '<p><strong>locked</strong> · 知乎暂不支持在此问题下新增和更新回答。</p>'
+            '</aside>'
         )
     archive_url_value = archive_url(file.stem)
     source_url_value = source_url(data, file.stem)
@@ -662,6 +903,8 @@ def fill_answer_template(data: dict, is_rss: bool = False) -> str:
     )
     return (
         template.replace('${"title"}', html_attr(title))
+        .replace('${"theme_head"}', READING_HEAD)
+        .replace('${"theme_switcher"}', THEME_SWITCHER_HTML)
         .replace('${"archive_url"}', html_attr(archive_url_value))
         .replace('${"source_url"}', html_attr(source_url_value))
         .replace('${"meta_description"}', html_attr(meta_description))
@@ -676,8 +919,10 @@ def fill_answer_template(data: dict, is_rss: bool = False) -> str:
         .replace('${"voteup_count"}', str(data["voteup_count"]))
         .replace('${"comment_count"}', str(data["comment_count"]))
         .replace('${"question"}', question_block)
+        .replace('${"archive_notice"}', archival_restoration_notice(restoration))
         .replace('${"content"}', data["content"])
-        .replace('${"reference"}', extract_reference(data["content"]))
+        .replace('${"backlinks"}', "" if is_rss else references.backlinks(file.stem))
+        .replace('${"reference"}', references.section(data["content"], is_rss))
         .replace("    ", "")
     )
 
@@ -695,16 +940,19 @@ for file in tqdm(list(Path("answer").glob("*.json"))):
     created_time_str = created_time.isoformat()
     created_time_formatted = created_time.strftime("%Y年%m月%d日")
 
-    data["content"] = process_content(data["content"])
+    restoration = restorations_data.get(f"/answer/{file.stem}")
+    data["content"] = process_content(
+        apply_archival_restoration(data["content"], restoration)
+    )
 
     # Prepare the HTML content
-    html_content = fill_answer_template(data)
+    html_content = fill_answer_template(data, restoration=restoration)
     # Write the rendered HTML to file
     output_file = Path("html") / f"{file.stem}.html"
     with open(output_file, "w", encoding="utf-8") as f:
         f.write(html_content)
 
-    rss_content = fill_answer_template(data, is_rss=True)
+    rss_content = fill_answer_template(data, restoration=restoration, is_rss=True)
 
     add_item(data, rss_content)
 

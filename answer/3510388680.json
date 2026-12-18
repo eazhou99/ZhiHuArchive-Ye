@@ -2,8 +2,8 @@
   "allow_segment_interaction": 1,
   "answer_type": "normal",
   "author": {
-    "avatar_url": "https://pic1.zhimg.com/v2-d571786b77078321f5f6ef92f4967877_l.jpg?source=2c26e567",
-    "avatar_url_template": "https://picx.zhimg.com/v2-d571786b77078321f5f6ef92f4967877.jpg?source=2c26e567",
+    "avatar_url": "https://picx.zhimg.com/v2-9796ebe52ff0c65c579f5fd38297bab8_l.jpg?source=2c26e567",
+    "avatar_url_template": "https://pica.zhimg.com/v2-9796ebe52ff0c65c579f5fd38297bab8.jpg?source=2c26e567",
     "badge": [
       {
         "description": "信息技术行业 算法工程师",
@@ -15,18 +15,18 @@
       "detail_badges": [
         {
           "badge_status": "passed",
-          "description": "知势榜教育校园领域影响力榜答主",
+          "description": "知势榜教育校园领域影响力榜上榜答主",
           "detail_type": "super_activity",
-          "icon": "https://pic1.zhimg.com/v2-4a07bc69c4bb04444721f35b32125c75_l.png?source=32738c0c",
+          "icon": "https://picx.zhimg.com/v2-4a07bc69c4bb04444721f35b32125c75_l.png?source=32738c0c",
           "night_icon": "https://picx.zhimg.com/v2-4a07bc69c4bb04444721f35b32125c75_l.png?source=32738c0c",
           "sources": [
             {
               "avatar_path": "",
               "avatar_url": "",
               "description": "",
-              "id": "27",
-              "name": "知势榜8月",
-              "priority": 27,
+              "id": "31",
+              "name": "知势榜10月",
+              "priority": 31,
               "token": "",
               "type": "content_potential_category",
               "url": ""
@@ -40,19 +40,19 @@
           "badge_status": "passed",
           "description": "信息技术行业 算法工程师",
           "detail_type": "identity_people",
-          "icon": "https://pica.zhimg.com/v2-2ddc5cc683982648f6f123616fb4ec09_l.png?source=32738c0c",
-          "night_icon": "https://picx.zhimg.com/v2-2ddc5cc683982648f6f123616fb4ec09_l.png?source=32738c0c",
+          "icon": "https://picx.zhimg.com/v2-2ddc5cc683982648f6f123616fb4ec09_l.png?source=32738c0c",
+          "night_icon": "https://pica.zhimg.com/v2-2ddc5cc683982648f6f123616fb4ec09_l.png?source=32738c0c",
           "sources": [],
           "title": "已认证的个人",
           "type": "identity",
           "url": "https://zhuanlan.zhihu.com/p/96956163"
         }
       ],
-      "icon": "https://pic1.zhimg.com/v2-27bfcba90e66db79ce8768ab807e017e_l.png?source=32738c0c",
+      "icon": "https://picx.zhimg.com/v2-27bfcba90e66db79ce8768ab807e017e_l.png?source=32738c0c",
       "merged_badges": [
         {
           "badge_status": "passed",
-          "description": "知势榜教育校园领域影响力榜答主",
+          "description": "知势榜教育校园领域影响力榜上榜答主",
           "detail_type": "best",
           "icon": "",
           "night_icon": "",
@@ -73,8 +73,8 @@
           "url": "https://zhuanlan.zhihu.com/p/96956163"
         }
       ],
-      "night_icon": "https://picx.zhimg.com/v2-27bfcba90e66db79ce8768ab807e017e_l.png?source=32738c0c",
-      "title": "知势榜教育校园领域影响力榜答主"
+      "night_icon": "https://pica.zhimg.com/v2-27bfcba90e66db79ce8768ab807e017e_l.png?source=32738c0c",
+      "title": "知势榜教育校园领域影响力榜上榜答主"
     },
     "gender": -1,
     "headline": "学校≠教育≠技能；文凭溢价=80%信号传递+20%人力资本",
@@ -104,12 +104,11 @@
   "force_login_when_click_read_more": false,
   "id": "3510388680",
   "is_collapsed": false,
-  "is_contain_ai_content": false,
   "is_copyable": true,
   "is_jump_native": false,
   "link_card_info": {
-    "https://zhuanlan.zhihu.com/p/669129982": "{\"card_type\":\"card_1\",\"display\":{\"title\":\"对成年后的非学校教育者的调查 III：职业生涯\",\"card_open_url\":\"https://zhuanlan.zhihu.com/p/669129982\",\"desc\":\"47 赞同 · 3 评论 \\u003ca class=\\\"tag type_a\\\"\\u003e文章\\u003c/a\\u003e\",\"content\":\"\\u003ca class=\\\"text normal/bold\\\" data-color=\\\"#444444\\\" data-night-color=\\\"#D3D3D3\\\"\\u003eThoughts Memo:\\u003c/a\\u003e 选择不接受小初高学校教育的人，将来会从事什么样的职业？我和同事 Gina Riley 近期进行了一项针对成年后的非学校教育者的调查，这是四篇文章系列中的第三篇。本文探讨了这些完全或部分跳过小初高、自主学习的人的职业选择。简而言之，我们发现他们中的大多数人最终选择了与童年玩耍时发展出的兴趣和激情相关的职业；他们中的大多数人选择了对自己来说更有意义、更令人激动且快乐的职业，而不是那些可能更赚钱的职业；有很高比例…\",\"image\":{\"image_url\":\"https://picx.zhimg.com/v2-5a48a51e5f90131da4370700432398d8_r.jpg?source=172ae18b\",\"ratio\":1,\"is_video\":false},\"bg_type\":\"dark\"},\"source\":{\"content_type\":\"ARTICLE\",\"content_id\":\"669129982\"},\"za_data\":{\"attach_info\":\"\"}}",
-    "https://zhuanlan.zhihu.com/p/672132830": "{\"card_type\":\"card_1\",\"display\":{\"title\":\"用科学研究来说明：暑假后返校对学生的严重危害\",\"card_open_url\":\"https://zhuanlan.zhihu.com/p/672132830\",\"desc\":\"42 赞同 · 6 评论 \\u003ca class=\\\"tag type_a\\\"\\u003e文章\\u003c/a\\u003e\",\"content\":\"\\u003ca class=\\\"text normal/bold\\\" data-color=\\\"#444444\\\" data-night-color=\\\"#D3D3D3\\\"\\u003eThoughts Memo:\\u003c/a\\u003e 儿童的心理健康危机在暑假明显减少，而在上学期间则有所上升。想象一下，在一份工作中，老板严密管理着一切。你被明确告知要做什么、怎样做、何时做。你必须粘在自己的座位上，直到老板说你可以离开为止。你的每一项工作都要接受评估，每天都要与其他员工的工作进行比较。很少有人信任你自己的决定。就业研究表明，这不仅是最乏味的就业环境，也是最有 压力的就业环境。过度的管理让人抓狂。小孩子也是人，他们和成年人一样，也…\",\"image\":{\"image_url\":\"https://picx.zhimg.com/v2-eb4d2ecb7ba270861bce82cd8285e9ec_r.jpg?source=172ae18b\",\"ratio\":1,\"is_video\":false},\"bg_type\":\"dark\"},\"source\":{\"content_type\":\"ARTICLE\",\"content_id\":\"672132830\"},\"za_data\":{\"attach_info\":\"\"}}"
+    "https://zhuanlan.zhihu.com/p/669129982": "{\"card_type\":\"card_1\",\"display\":{\"title\":\"对成年后的非学校教育者的调查 III：职业生涯\",\"card_open_url\":\"https://zhuanlan.zhihu.com/p/669129982\",\"desc\":\"47 赞同 · 4 评论 \\u003ca class=\\\"tag type_a\\\"\\u003e文章\\u003c/a\\u003e\",\"content\":\"\\u003ca class=\\\"text normal/bold\\\" data-color=\\\"#444444\\\" data-night-color=\\\"#D3D3D3\\\"\\u003eThoughts Memo:\\u003c/a\\u003e 选择不接受小初高学校教育的人，将来会从事什么样的职业？我和同事 Gina Riley 近期进行了一项针对成年后的非学校教育者的调查，这是四篇文章系列中的第三篇。本文探讨了这些完全或部分跳过小初高、自主学习的人的职业选择。简而言之，我们发现他们中的大多数人最终选择了与童年玩耍时发展出的兴趣和激情相关的职业；他们中的大多数人选择了对自己来说更有意义、更令人激动且快乐的职业，而不是那些可能更赚钱的职业；有很高比例…\",\"image\":{\"image_url\":\"https://picx.zhimg.com/v2-5a48a51e5f90131da4370700432398d8_r.jpg?source=172ae18b\",\"ratio\":1,\"is_video\":false},\"bg_type\":\"dark\"},\"source\":{\"content_type\":\"ARTICLE\",\"content_id\":\"669129982\"},\"za_data\":{\"attach_info\":\"\"}}",
+    "https://zhuanlan.zhihu.com/p/672132830": "{\"card_type\":\"card_1\",\"display\":{\"title\":\"用科学研究来说明：暑假后返校对学生的严重危害\",\"card_open_url\":\"https://zhuanlan.zhihu.com/p/672132830\",\"desc\":\"42 赞同 · 6 评论 \\u003ca class=\\\"tag type_a\\\"\\u003e文章\\u003c/a\\u003e\",\"content\":\"\\u003ca class=\\\"text normal/bold\\\" data-color=\\\"#444444\\\" data-night-color=\\\"#D3D3D3\\\"\\u003eThoughts Memo:\\u003c/a\\u003e 儿童的心理健康危机在暑假明显减少，而在上学期间则有所上升。想象一下，在一份工作中，老板严密管理着一切。你被明确告知要做什么、怎样做、何时做。你必须粘在自己的座位上，直到老板说你可以离开为止。你的每一项工作都要接受评估，每天都要与其他员工的工作进行比较。很少有人信任你自己的决定。就业研究表明，这不仅是最乏味的就业环境，也是最有 压力的就业环境。过度的管理让人抓狂。小孩子也是人，他们和成年人一样，也…\",\"image\":{\"image_url\":\"https://pica.zhimg.com/v2-eb4d2ecb7ba270861bce82cd8285e9ec_r.jpg?source=172ae18b\",\"ratio\":1,\"is_video\":false},\"bg_type\":\"dark\"},\"source\":{\"content_type\":\"ARTICLE\",\"content_id\":\"672132830\"},\"za_data\":{\"attach_info\":\"\"}}"
   },
   "podcast_audio_enter": {
     "action_url": "zhihu://podcast/audio_player/1825340223?contentId=3510388680&contentType=answer&subType=&entrance=detail_page",
@@ -135,5 +134,5 @@
   "type": "answer",
   "updated_time": 1716726391,
   "url": "https://www.zhihu.com/api/v4/answers/3510388680",
-  "voteup_count": 70
+  "voteup_count": 72
 }

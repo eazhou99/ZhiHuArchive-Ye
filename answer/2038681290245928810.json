@@ -2,8 +2,8 @@
   "allow_segment_interaction": 1,
   "answer_type": "normal",
   "author": {
-    "avatar_url": "https://picx.zhimg.com/v2-bb293ed1595976fb7fa59624392e0e0d_l.jpg?source=2c26e567",
-    "avatar_url_template": "https://pic1.zhimg.com/v2-bb293ed1595976fb7fa59624392e0e0d.jpg?source=2c26e567",
+    "avatar_url": "https://picx.zhimg.com/v2-9796ebe52ff0c65c579f5fd38297bab8_l.jpg?source=2c26e567",
+    "avatar_url_template": "https://picx.zhimg.com/v2-9796ebe52ff0c65c579f5fd38297bab8.jpg?source=2c26e567",
     "badge": [
       {
         "description": "信息技术行业 算法工程师",
@@ -15,18 +15,18 @@
       "detail_badges": [
         {
           "badge_status": "passed",
-          "description": "知势榜教育校园领域影响力榜答主",
+          "description": "知势榜教育校园领域影响力榜上榜答主",
           "detail_type": "super_activity",
-          "icon": "https://picx.zhimg.com/v2-4a07bc69c4bb04444721f35b32125c75_l.png?source=32738c0c",
-          "night_icon": "https://pic1.zhimg.com/v2-4a07bc69c4bb04444721f35b32125c75_l.png?source=32738c0c",
+          "icon": "https://pica.zhimg.com/v2-4a07bc69c4bb04444721f35b32125c75_l.png?source=32738c0c",
+          "night_icon": "https://picx.zhimg.com/v2-4a07bc69c4bb04444721f35b32125c75_l.png?source=32738c0c",
           "sources": [
             {
               "avatar_path": "",
               "avatar_url": "",
               "description": "",
-              "id": "27",
-              "name": "知势榜8月",
-              "priority": 27,
+              "id": "31",
+              "name": "知势榜10月",
+              "priority": 31,
               "token": "",
               "type": "content_potential_category",
               "url": ""
@@ -40,19 +40,19 @@
           "badge_status": "passed",
           "description": "信息技术行业 算法工程师",
           "detail_type": "identity_people",
-          "icon": "https://pic1.zhimg.com/v2-2ddc5cc683982648f6f123616fb4ec09_l.png?source=32738c0c",
-          "night_icon": "https://pica.zhimg.com/v2-2ddc5cc683982648f6f123616fb4ec09_l.png?source=32738c0c",
+          "icon": "https://picx.zhimg.com/v2-2ddc5cc683982648f6f123616fb4ec09_l.png?source=32738c0c",
+          "night_icon": "https://picx.zhimg.com/v2-2ddc5cc683982648f6f123616fb4ec09_l.png?source=32738c0c",
           "sources": [],
           "title": "已认证的个人",
           "type": "identity",
           "url": "https://zhuanlan.zhihu.com/p/96956163"
         }
       ],
-      "icon": "https://pic1.zhimg.com/v2-27bfcba90e66db79ce8768ab807e017e_l.png?source=32738c0c",
+      "icon": "https://picx.zhimg.com/v2-27bfcba90e66db79ce8768ab807e017e_l.png?source=32738c0c",
       "merged_badges": [
         {
           "badge_status": "passed",
-          "description": "知势榜教育校园领域影响力榜答主",
+          "description": "知势榜教育校园领域影响力榜上榜答主",
           "detail_type": "best",
           "icon": "",
           "night_icon": "",
@@ -73,8 +73,8 @@
           "url": "https://zhuanlan.zhihu.com/p/96956163"
         }
       ],
-      "night_icon": "https://picx.zhimg.com/v2-27bfcba90e66db79ce8768ab807e017e_l.png?source=32738c0c",
-      "title": "知势榜教育校园领域影响力榜答主"
+      "night_icon": "https://pic1.zhimg.com/v2-27bfcba90e66db79ce8768ab807e017e_l.png?source=32738c0c",
+      "title": "知势榜教育校园领域影响力榜上榜答主"
     },
     "gender": -1,
     "headline": "学校≠教育≠技能；文凭溢价=80%信号传递+20%人力资本",
@@ -125,6 +125,7 @@
       "marks": [
         {
           "end_index": 42,
+          "is_annotation": false,
           "seg_info": {
             "comment_count": 4,
             "is_like": false,
@@ -145,6 +146,7 @@
       "marks": [
         {
           "end_index": 59,
+          "is_annotation": false,
           "seg_info": {
             "comment_count": 1,
             "is_like": false,
@@ -165,6 +167,7 @@
       "marks": [
         {
           "end_index": 135,
+          "is_annotation": false,
           "seg_info": {
             "comment_count": 2,
             "is_like": false,
@@ -185,6 +188,7 @@
       "marks": [
         {
           "end_index": 82,
+          "is_annotation": false,
           "seg_info": {
             "comment_count": 0,
             "is_like": false,
@@ -205,6 +209,7 @@
       "marks": [
         {
           "end_index": 100,
+          "is_annotation": false,
           "seg_info": {
             "comment_count": 0,
             "is_like": false,
@@ -212,7 +217,7 @@
             "like_count": 17,
             "my_comment_count": 0,
             "seg_ids": [
-              "2038919738890397558"
+              "2038950968839119457"
             ]
           },
           "start_index": 0
@@ -225,6 +230,7 @@
       "marks": [
         {
           "end_index": 81,
+          "is_annotation": false,
           "seg_info": {
             "comment_count": 1,
             "is_like": false,
@@ -232,29 +238,29 @@
             "like_count": 26,
             "my_comment_count": 0,
             "seg_ids": [
-              "2038787893381035929",
-              "2038772059468210924",
+              "2038757153939443735",
               "2038954296042115806",
-              "2038898502042899112",
-              "2038744441469527182",
-              "2038907458765198913",
-              "2038774408886625513",
-              "2038788596229002382",
-              "2038755088517305608",
-              "2038776515509367328",
-              "2038916361586488792",
-              "2038777105643787915",
-              "2038950645437346886",
-              "2038935291713566618",
-              "2038949055280231532",
+              "2039032659377123837",
               "2038971641082929742",
-              "2038793518827753693",
+              "2038777105643787915",
+              "2038776515509367328",
+              "2038907458765198913",
+              "2038788596229002382",
+              "2038787893381035929",
+              "2038935291713566618",
+              "2038916361586488792",
+              "2038744441469527182",
+              "2038774408886625513",
+              "2038755088517305608",
               "2038838089007805138",
-              "2038859633390006775",
+              "2038950645437346886",
+              "2038898502042899112",
+              "2038949055280231532",
+              "2038793518827753693",
               "2038919872411906306",
               "2038789211675943147",
-              "2038757153939443735",
-              "2039032659377123837",
+              "2038859633390006775",
+              "2038772059468210924",
               "2038719850198078120"
             ]
           },
@@ -268,6 +274,7 @@
       "marks": [
         {
           "end_index": 81,
+          "is_annotation": false,
           "seg_info": {
             "comment_count": 1,
             "is_like": false,
@@ -275,29 +282,29 @@
             "like_count": 26,
             "my_comment_count": 0,
             "seg_ids": [
-              "2038787893381035929",
-              "2038772059468210924",
+              "2038757153939443735",
               "2038954296042115806",
-              "2038898502042899112",
-              "2038744441469527182",
-              "2038907458765198913",
-              "2038774408886625513",
-              "2038788596229002382",
-              "2038755088517305608",
-              "2038776515509367328",
-              "2038916361586488792",
-              "2038777105643787915",
-              "2038950645437346886",
-              "2038935291713566618",
-              "2038949055280231532",
+              "2039032659377123837",
               "2038971641082929742",
-              "2038793518827753693",
+              "2038777105643787915",
+              "2038776515509367328",
+              "2038907458765198913",
+              "2038788596229002382",
+              "2038787893381035929",
+              "2038935291713566618",
+              "2038916361586488792",
+              "2038744441469527182",
+              "2038774408886625513",
+              "2038755088517305608",
               "2038838089007805138",
-              "2038859633390006775",
+              "2038950645437346886",
+              "2038898502042899112",
+              "2038949055280231532",
+              "2038793518827753693",
               "2038919872411906306",
               "2038789211675943147",
-              "2038757153939443735",
-              "2039032659377123837",
+              "2038859633390006775",
+              "2038772059468210924",
               "2038719850198078120"
             ]
           },
@@ -311,6 +318,7 @@
       "marks": [
         {
           "end_index": 72,
+          "is_annotation": false,
           "seg_info": {
             "comment_count": 2,
             "is_like": false,
@@ -318,7 +326,7 @@
             "like_count": 20,
             "my_comment_count": 0,
             "seg_ids": [
-              "2038916485813417873"
+              "2038920150292895161"
             ]
           },
           "start_index": 0
@@ -331,14 +339,15 @@
       "marks": [
         {
           "end_index": 38,
+          "is_annotation": false,
           "seg_info": {
             "comment_count": 0,
             "is_like": false,
             "is_span": false,
-            "like_count": 44,
+            "like_count": 45,
             "my_comment_count": 0,
             "seg_ids": [
-              "2038859916358760076"
+              "2038909040428855456"
             ]
           },
           "start_index": 0
@@ -351,5 +360,5 @@
   "type": "answer",
   "updated_time": 1778839496,
   "url": "https://www.zhihu.com/api/v4/answers/2038681290245928810",
-  "voteup_count": 3011
+  "voteup_count": 3015
 }

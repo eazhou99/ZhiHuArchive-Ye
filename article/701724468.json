@@ -5,7 +5,7 @@
   "article_type": "normal",
   "excerpt_title": "",
   "url": "https://api.zhihu.com/articles/701724468",
-  "image_url": "https://pica.zhimg.com/v2-766f740e5d13c989e46f39bda658c7ae_720w.jpg?source=172ae18b",
+  "image_url": "https://picx.zhimg.com/v2-766f740e5d13c989e46f39bda658c7ae_720w.jpg?source=172ae18b",
   "title_image": "https://picx.zhimg.com/v2-766f740e5d13c989e46f39bda658c7ae_720w.jpg?source=172ae18b",
   "excerpt": "GPT-4 最近迎来了它的一岁生日。然而，我必须承认，我仍未消化我们所生活的这个变化的世界。我经常发现自己仍在坚持那些在大语言模型（LLM）出现之前形成的计划和信念。与其做一些零散的更新，我更希望退一步，深入理解：在一个拥有强人工智能的世界里，我…",
   "created": 1717559827,
@@ -18,13 +18,13 @@
     "is_following": false,
     "url_token": "JarrettYe",
     "id": "3c9990a12cdbcd92e20b1387b160f0a3",
-    "description": "Anki 高考践行者，教育英特纳雄耐尔一定会实现！\n我的个人主页：https://l-m-sherlock.github.io/",
+    "description": "本科毕业哈尔滨工业大学（深圳）计算机专业。目前在墨墨科技担任研究工程师，专注于间隔重复算法和人类记忆建模。\n\nThoughts Memo 汉化组的组长，这是一个致力于传播教育技术的翻译小组。知乎备份：https://l-m-sherlock.github.io/ZhiHuArchive/",
     "name": "Jarrett Ye",
     "is_advertiser": false,
     "headline": "钻研人类记忆，探索复习算法。改善教育公平，践行自由学习。",
     "gender": 1,
     "url": "https://api.zhihu.com/people/3c9990a12cdbcd92e20b1387b160f0a3",
-    "avatar_url": "https://picx.zhimg.com/v2-531a5c925d857e1a3b944414bbd451c6_l.jpg?source=172ae18b",
+    "avatar_url": "https://pic1.zhimg.com/v2-531a5c925d857e1a3b944414bbd451c6_l.jpg?source=172ae18b",
     "is_org": false,
     "type": "people",
     "badge": [],
@@ -74,7 +74,7 @@
       "name": "学习"
     }
   ],
-  "voteup_count": 96,
+  "voteup_count": 107,
   "voting": 0,
   "heavy_up_status": "allow_heavy_up",
   "column": {
@@ -84,7 +84,7 @@
     "is_following": false,
     "url_token": "c_1525784109008203776",
     "id": "c_1525784109008203776",
-    "articles_count": 189,
+    "articles_count": 200,
     "accept_submission": true,
     "title": "助记媒介 & 思想工具",
     "url": "https://api.zhihu.com/columns/c_1525784109008203776",
@@ -100,7 +100,7 @@
       "is_following": false,
       "url_token": "JarrettYe",
       "id": "3c9990a12cdbcd92e20b1387b160f0a3",
-      "description": "Anki 高考践行者，教育英特纳雄耐尔一定会实现！\n我的个人主页：https://l-m-sherlock.github.io/",
+      "description": "本科毕业哈尔滨工业大学（深圳）计算机专业。目前在墨墨科技担任研究工程师，专注于间隔重复算法和人类记忆建模。\n\nThoughts Memo 汉化组的组长，这是一个致力于传播教育技术的翻译小组。知乎备份：https://l-m-sherlock.github.io/ZhiHuArchive/",
       "name": "Jarrett Ye",
       "is_advertiser": false,
       "headline": "钻研人类记忆，探索复习算法。改善教育公平，践行自由学习。",
@@ -117,7 +117,7 @@
         "night_icon": ""
       }
     },
-    "followers": 66,
+    "followers": 92,
     "type": "column",
     "column_type": "normal"
   },
@@ -134,7 +134,7 @@
         "is_following": false,
         "url_token": "c_1525784109008203776",
         "id": "c_1525784109008203776",
-        "articles_count": 189,
+        "articles_count": 200,
         "accept_submission": true,
         "title": "助记媒介 & 思想工具",
         "url": "https://api.zhihu.com/columns/c_1525784109008203776",
@@ -150,7 +150,7 @@
           "is_following": false,
           "url_token": "JarrettYe",
           "id": "3c9990a12cdbcd92e20b1387b160f0a3",
-          "description": "Anki 高考践行者，教育英特纳雄耐尔一定会实现！\n我的个人主页：https://l-m-sherlock.github.io/",
+          "description": "本科毕业哈尔滨工业大学（深圳）计算机专业。目前在墨墨科技担任研究工程师，专注于间隔重复算法和人类记忆建模。\n\nThoughts Memo 汉化组的组长，这是一个致力于传播教育技术的翻译小组。知乎备份：https://l-m-sherlock.github.io/ZhiHuArchive/",
           "name": "Jarrett Ye",
           "is_advertiser": false,
           "headline": "钻研人类记忆，探索复习算法。改善教育公平，践行自由学习。",
@@ -167,7 +167,56 @@
             "night_icon": ""
           }
         },
-        "followers": 66,
+        "followers": 92,
+        "type": "column",
+        "column_type": "normal"
+      }
+    },
+    {
+      "id": 54689182,
+      "state": "accepted",
+      "type": "first_publish",
+      "column": {
+        "description": "",
+        "can_manage": false,
+        "intro": "<p>ASI 前夜，人类何去何从？</p>",
+        "is_following": false,
+        "url_token": "c_2085111823087547085",
+        "id": "c_2085111823087547085",
+        "articles_count": 22,
+        "accept_submission": true,
+        "title": "走向奇点",
+        "url": "https://api.zhihu.com/columns/c_2085111823087547085",
+        "comment_permission": "all",
+        "created": 1789909398,
+        "updated": 1789909408,
+        "image_url": "https://pic1.zhimg.com/v2-61bb5d458e8ec2b2827ca1dfef22dc14_720w.jpg?source=172ae18b",
+        "author": {
+          "is_followed": false,
+          "avatar_url_template": "https://picx.zhimg.com/v2-9796ebe52ff0c65c579f5fd38297bab8.jpg?source=172ae18b",
+          "uid": "592323397158703104",
+          "user_type": "people",
+          "is_following": false,
+          "url_token": "L.M.Sherlock",
+          "id": "4c592f496dc33822b560b382907ff1d0",
+          "description": "欢迎关注 Thoughts Memo 汉化组！我们关注的话题包括但不限于认知科学、知识工作、学习方法、学校教育、理性思考、儿童权利，目前已经完成翻译 1400 多篇文章。\n\n加入汉化组：https://paratranz.cn/projects/3131",
+          "name": "Thoughts Memo",
+          "is_advertiser": false,
+          "headline": "学校≠教育≠技能；文凭溢价=80%信号传递+20%人力资本",
+          "gender": -1,
+          "url": "https://api.zhihu.com/people/4c592f496dc33822b560b382907ff1d0",
+          "avatar_url": "https://picx.zhimg.com/v2-9796ebe52ff0c65c579f5fd38297bab8_l.jpg?source=172ae18b",
+          "is_org": false,
+          "type": "people",
+          "badge_v2": {
+            "title": "",
+            "merged_badges": [],
+            "detail_badges": [],
+            "icon": "",
+            "night_icon": ""
+          }
+        },
+        "followers": 84,
         "type": "column",
         "column_type": "normal"
       }
@@ -194,7 +243,7 @@
   "is_labeled": false,
   "has_publishing_draft": false,
   "is_favorited": false,
-  "favlists_count": 148,
+  "favlists_count": 183,
   "is_normal": true,
   "status": 0,
   "activity_topping_info": {
@@ -214,12 +263,38 @@
   "mcn_fp_show": -1,
   "is_visible": true,
   "is_liked": false,
-  "liked_count": 8,
+  "liked_count": 10,
   "has_column": true,
-  "republishers": [],
+  "republishers": [
+    {
+      "is_followed": false,
+      "avatar_url_template": "https://picx.zhimg.com/v2-9796ebe52ff0c65c579f5fd38297bab8.jpg?source=172ae18b",
+      "uid": "592323397158703104",
+      "user_type": "people",
+      "is_following": false,
+      "url_token": "L.M.Sherlock",
+      "id": "4c592f496dc33822b560b382907ff1d0",
+      "description": "欢迎关注 Thoughts Memo 汉化组！我们关注的话题包括但不限于认知科学、知识工作、学习方法、学校教育、理性思考、儿童权利，目前已经完成翻译 1400 多篇文章。\n\n加入汉化组：https://paratranz.cn/projects/3131",
+      "name": "Thoughts Memo",
+      "is_advertiser": false,
+      "headline": "学校≠教育≠技能；文凭溢价=80%信号传递+20%人力资本",
+      "gender": -1,
+      "url": "https://api.zhihu.com/people/4c592f496dc33822b560b382907ff1d0",
+      "avatar_url": "https://picx.zhimg.com/v2-9796ebe52ff0c65c579f5fd38297bab8_l.jpg?source=172ae18b",
+      "is_org": false,
+      "type": "people",
+      "badge_v2": {
+        "title": "",
+        "merged_badges": [],
+        "detail_badges": [],
+        "icon": "",
+        "night_icon": ""
+      }
+    }
+  ],
   "is_new_link_card": true,
   "emoji_reaction": {
-    "like_count": 8,
+    "like_count": 10,
     "like_has_set": false
   },
   "ab_param": {
@@ -242,14 +317,14 @@
   "reaction_instruction": {},
   "reaction": {
     "statistics": {
-      "up_vote_count": 96,
+      "up_vote_count": 107,
       "down_vote_count": 0,
-      "like_count": 8,
+      "like_count": 10,
       "comment_count": 2,
       "share_count": 0,
       "play_count": 0,
       "interest_play_count": 0,
-      "favorites": 148,
+      "favorites": 183,
       "pv_count": 0,
       "bullet_count": 0,
       "applaud_count": 0,

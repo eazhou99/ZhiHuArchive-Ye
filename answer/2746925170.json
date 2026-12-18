@@ -2,8 +2,8 @@
   "allow_segment_interaction": 1,
   "answer_type": "normal",
   "author": {
-    "avatar_url": "https://picx.zhimg.com/v2-d571786b77078321f5f6ef92f4967877_l.jpg?source=2c26e567",
-    "avatar_url_template": "https://picx.zhimg.com/v2-d571786b77078321f5f6ef92f4967877.jpg?source=2c26e567",
+    "avatar_url": "https://pic1.zhimg.com/v2-9796ebe52ff0c65c579f5fd38297bab8_l.jpg?source=2c26e567",
+    "avatar_url_template": "https://picx.zhimg.com/v2-9796ebe52ff0c65c579f5fd38297bab8.jpg?source=2c26e567",
     "badge": [
       {
         "description": "信息技术行业 算法工程师",
@@ -15,18 +15,18 @@
       "detail_badges": [
         {
           "badge_status": "passed",
-          "description": "知势榜教育校园领域影响力榜答主",
+          "description": "知势榜教育校园领域影响力榜上榜答主",
           "detail_type": "super_activity",
-          "icon": "https://pica.zhimg.com/v2-4a07bc69c4bb04444721f35b32125c75_l.png?source=32738c0c",
+          "icon": "https://picx.zhimg.com/v2-4a07bc69c4bb04444721f35b32125c75_l.png?source=32738c0c",
           "night_icon": "https://pic1.zhimg.com/v2-4a07bc69c4bb04444721f35b32125c75_l.png?source=32738c0c",
           "sources": [
             {
               "avatar_path": "",
               "avatar_url": "",
               "description": "",
-              "id": "27",
-              "name": "知势榜8月",
-              "priority": 27,
+              "id": "31",
+              "name": "知势榜10月",
+              "priority": 31,
               "token": "",
               "type": "content_potential_category",
               "url": ""
@@ -41,18 +41,18 @@
           "description": "信息技术行业 算法工程师",
           "detail_type": "identity_people",
           "icon": "https://picx.zhimg.com/v2-2ddc5cc683982648f6f123616fb4ec09_l.png?source=32738c0c",
-          "night_icon": "https://pica.zhimg.com/v2-2ddc5cc683982648f6f123616fb4ec09_l.png?source=32738c0c",
+          "night_icon": "https://picx.zhimg.com/v2-2ddc5cc683982648f6f123616fb4ec09_l.png?source=32738c0c",
           "sources": [],
           "title": "已认证的个人",
           "type": "identity",
           "url": "https://zhuanlan.zhihu.com/p/96956163"
         }
       ],
-      "icon": "https://picx.zhimg.com/v2-27bfcba90e66db79ce8768ab807e017e_l.png?source=32738c0c",
+      "icon": "https://pic1.zhimg.com/v2-27bfcba90e66db79ce8768ab807e017e_l.png?source=32738c0c",
       "merged_badges": [
         {
           "badge_status": "passed",
-          "description": "知势榜教育校园领域影响力榜答主",
+          "description": "知势榜教育校园领域影响力榜上榜答主",
           "detail_type": "best",
           "icon": "",
           "night_icon": "",
@@ -73,8 +73,8 @@
           "url": "https://zhuanlan.zhihu.com/p/96956163"
         }
       ],
-      "night_icon": "https://picx.zhimg.com/v2-27bfcba90e66db79ce8768ab807e017e_l.png?source=32738c0c",
-      "title": "知势榜教育校园领域影响力榜答主"
+      "night_icon": "https://pica.zhimg.com/v2-27bfcba90e66db79ce8768ab807e017e_l.png?source=32738c0c",
+      "title": "知势榜教育校园领域影响力榜上榜答主"
     },
     "gender": -1,
     "headline": "学校≠教育≠技能；文凭溢价=80%信号传递+20%人力资本",
@@ -104,13 +104,12 @@
   "force_login_when_click_read_more": false,
   "id": "2746925170",
   "is_collapsed": false,
-  "is_contain_ai_content": false,
   "is_copyable": true,
   "is_jump_native": false,
   "link_card_info": {
-    "https://zhuanlan.zhihu.com/p/490699755": "{\"card_type\":\"card_1\",\"display\":{\"title\":\"Bjork ：「上帝啊，这个困难正合我意」——  合意困难\",\"card_open_url\":\"https://zhuanlan.zhihu.com/p/490699755\",\"desc\":\"30 赞同 · 2 评论 \\u003ca class=\\\"tag type_a\\\"\\u003e文章\\u003c/a\\u003e\",\"content\":\"\\u003ca class=\\\"text normal/bold\\\" data-color=\\\"#444444\\\" data-night-color=\\\"#D3D3D3\\\"\\u003eThoughts Memo:\\u003c/a\\u003e 培训中如果刻意引入困难，效果往往更加显著。 下列实验是 Robert A. Bjork (1994 年) 所举的例子，来说明合意困难提升长期表现： 将性质不同的任务混合在一起，而不是按任务类型给任务分组 改变任务的参数 改变学习课程的环境背景 创造「环境干扰」，提高所需注意力：比如让一些提供的资源在组织结构上有所不同 减少反馈频率（例如，每隔 N 次实验提供一次汇总的反馈，或者逐渐降低反馈的频率）。 这些措施有相同的意图，即降低…\",\"image\":{\"image_url\":\"https://pica.zhimg.com/v2-0ec220f9f0a918b98115b8870ad0ab00_r.jpg?source=172ae18b\",\"ratio\":1,\"is_video\":false},\"bg_type\":\"dark\"},\"source\":{\"content_type\":\"ARTICLE\",\"content_id\":\"490699755\"},\"za_data\":{\"attach_info\":\"\"}}",
-    "https://zhuanlan.zhihu.com/p/67390960": "{\"card_type\":\"card_1\",\"display\":{\"title\":\"9 毒性记忆\",\"card_open_url\":\"https://zhuanlan.zhihu.com/p/67390960\",\"desc\":\"188 赞同 · 14 评论 \\u003ca class=\\\"tag type_a\\\"\\u003e文章\\u003c/a\\u003e\",\"content\":\"\\u003ca class=\\\"text normal/bold\\\" data-color=\\\"#444444\\\" data-night-color=\\\"#D3D3D3\\\"\\u003eThoughts Memo:\\u003c/a\\u003e 因学习不当而导致的 学习内驱力 [1]衰退，可能源于记忆积累不足和遗忘 [2]加速。然而，一些寄生性的、有害的记忆（即毒性记忆）的形成，也可能是导致人们对学校和学习的厌恶感与日俱增的元凶。9.1 对学校的恨对学习的恨，对学校的恨，或是对数学等特定学科的恨，都源于同一种机制： 毒性记忆。正如巴甫洛夫的狗可以被训练到一听到铃声就恐惧，人也可以被训练到一看到数学公式就恐慌。 9.2 什么是毒性记忆？为 本书 [3]之目的，我提…\",\"image\":{\"image_url\":\"https://picx.zhimg.com/v2-2eb459700ddfbaf65b3ad90b86ee2d4f.jpg?source=7e7ef6e2\\u0026needBackground=1\",\"ratio\":1,\"is_video\":false},\"bg_type\":\"dark\"},\"source\":{\"content_type\":\"ARTICLE\",\"content_id\":\"67390960\"},\"za_data\":{\"attach_info\":\"\"}}",
-    "https://zhuanlan.zhihu.com/p/73366114": "{\"card_type\":\"card_1\",\"display\":{\"title\":\"17 托儿所的苦难\",\"card_open_url\":\"https://zhuanlan.zhihu.com/p/73366114\",\"desc\":\"25 赞同 · 3 评论 \\u003ca class=\\\"tag type_a\\\"\\u003e文章\\u003c/a\\u003e\",\"content\":\"\\u003ca class=\\\"text normal/bold\\\" data-color=\\\"#444444\\\" data-night-color=\\\"#D3D3D3\\\"\\u003eThoughts Memo:\\u003c/a\\u003e 原文： 17 Daycare misery 17.1 托儿所的益处对许多父母来说，托儿所是不可避免的选择。托儿所设施日益完善。他们使用更好的科学方法，进行更好的实践操作。随着时代进步不断学习新知。因此，我不希望任何人对我接下来所说的感到难过。毕竟托儿所日益精进。而对于特朗普当选前版的 Mike Pence，我也表示同意： 托儿所里的孩子们得到的待遇并不公正。即使是最好、最专业的托儿所机构也无法有效地取代一位好母亲。很难说能找到可信…\",\"image\":{\"image_url\":\"https://picx.zhimg.com/v2-09afdb3f0f2c5f85eac78d739fab00a8_r.jpg?source=172ae18b\",\"ratio\":1,\"is_video\":false},\"bg_type\":\"dark\"},\"source\":{\"content_type\":\"ARTICLE\",\"content_id\":\"73366114\"},\"za_data\":{\"attach_info\":\"\"}}"
+    "https://zhuanlan.zhihu.com/p/490699755": "{\"card_type\":\"card_1\",\"display\":{\"title\":\"Bjork ：「上帝啊，这个困难正合我意」——  合意困难\",\"card_open_url\":\"https://zhuanlan.zhihu.com/p/490699755\",\"desc\":\"30 赞同 · 2 评论 \\u003ca class=\\\"tag type_a\\\"\\u003e文章\\u003c/a\\u003e\",\"content\":\"\\u003ca class=\\\"text normal/bold\\\" data-color=\\\"#444444\\\" data-night-color=\\\"#D3D3D3\\\"\\u003eThoughts Memo:\\u003c/a\\u003e 培训中如果刻意引入困难，效果往往更加显著。 下列实验是 Robert A. Bjork (1994 年) 所举的例子，来说明合意困难提升长期表现： 将性质不同的任务混合在一起，而不是按任务类型给任务分组 改变任务的参数 改变学习课程的环境背景 创造「环境干扰」，提高所需注意力：比如让一些提供的资源在组织结构上有所不同 减少反馈频率（例如，每隔 N 次实验提供一次汇总的反馈，或者逐渐降低反馈的频率）。 这些措施有相同的意图，即降低…\",\"image\":{\"image_url\":\"https://picx.zhimg.com/v2-0ec220f9f0a918b98115b8870ad0ab00_r.jpg?source=172ae18b\",\"ratio\":1,\"is_video\":false},\"bg_type\":\"dark\"},\"source\":{\"content_type\":\"ARTICLE\",\"content_id\":\"490699755\"},\"za_data\":{\"attach_info\":\"\"}}",
+    "https://zhuanlan.zhihu.com/p/67390960": "{\"card_type\":\"card_1\",\"display\":{\"title\":\"9 毒性记忆\",\"card_open_url\":\"https://zhuanlan.zhihu.com/p/67390960\",\"desc\":\"231 赞同 · 14 评论 \\u003ca class=\\\"tag type_a\\\"\\u003e文章\\u003c/a\\u003e\",\"content\":\"\\u003ca class=\\\"text normal/bold\\\" data-color=\\\"#444444\\\" data-night-color=\\\"#D3D3D3\\\"\\u003eThoughts Memo:\\u003c/a\\u003e 因学习不当而导致的 学习内驱力 [1]衰退，可能源于记忆积累不足和遗忘 [2][3]加速。然而，一些寄生性的、有害的记忆（即毒性记忆）的形成，也可能是导致人们对学校和学习的厌恶感与日俱增的元凶。9.1 对学校的恨对学习的恨，对学校的恨，或是对数学等特定学科的恨，都源于同一种机制： 毒性记忆。正如巴甫洛夫的狗可以被训练到一听到铃声就恐惧，人也可以被训练到一看到数学公式就恐慌。 9.2 什么是毒性记忆？为 本书 [4]之目的，我…\",\"image\":{\"image_url\":\"https://picx.zhimg.com/v2-2eb459700ddfbaf65b3ad90b86ee2d4f_r.jpg?source=172ae18b\",\"ratio\":1,\"is_video\":false},\"bg_type\":\"dark\"},\"source\":{\"content_type\":\"ARTICLE\",\"content_id\":\"67390960\"},\"za_data\":{\"attach_info\":\"\"}}",
+    "https://zhuanlan.zhihu.com/p/73366114": "{\"card_type\":\"card_1\",\"display\":{\"title\":\"17 托儿所的苦难\",\"card_open_url\":\"https://zhuanlan.zhihu.com/p/73366114\",\"desc\":\"27 赞同 · 3 评论 \\u003ca class=\\\"tag type_a\\\"\\u003e文章\\u003c/a\\u003e\",\"content\":\"\\u003ca class=\\\"text normal/bold\\\" data-color=\\\"#444444\\\" data-night-color=\\\"#D3D3D3\\\"\\u003eThoughts Memo:\\u003c/a\\u003e 原文： 17 Daycare misery 17.1 托儿所的益处对许多父母来说，托儿所是不可避免的选择。托儿所设施日益完善。他们使用更好的科学方法，进行更好的实践操作。随着时代进步不断学习新知。因此，我不希望任何人对我接下来所说的感到难过。毕竟托儿所日益精进。而对于特朗普当选前版的 Mike Pence，我也表示同意： 托儿所里的孩子们得到的待遇并不公正。即使是最好、最专业的托儿所机构也无法有效地取代一位好母亲。很难说能找到可信…\",\"image\":{\"image_url\":\"https://picx.zhimg.com/v2-09afdb3f0f2c5f85eac78d739fab00a8_r.jpg?source=172ae18b\",\"ratio\":1,\"is_video\":false},\"bg_type\":\"dark\"},\"source\":{\"content_type\":\"ARTICLE\",\"content_id\":\"73366114\"},\"za_data\":{\"attach_info\":\"\"}}"
   },
   "podcast_audio_enter": {
     "action_url": "zhihu://podcast/audio_player/0?contentId=2746925170&contentType=answer&subType=&entrance=detail_page",

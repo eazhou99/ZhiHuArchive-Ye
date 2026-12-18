@@ -2,8 +2,8 @@
   "allow_segment_interaction": 1,
   "answer_type": "normal",
   "author": {
-    "avatar_url": "https://picx.zhimg.com/v2-d571786b77078321f5f6ef92f4967877_l.jpg?source=2c26e567",
-    "avatar_url_template": "https://pica.zhimg.com/v2-d571786b77078321f5f6ef92f4967877.jpg?source=2c26e567",
+    "avatar_url": "https://picx.zhimg.com/v2-9796ebe52ff0c65c579f5fd38297bab8_l.jpg?source=2c26e567",
+    "avatar_url_template": "https://picx.zhimg.com/v2-9796ebe52ff0c65c579f5fd38297bab8.jpg?source=2c26e567",
     "badge": [
       {
         "description": "信息技术行业 算法工程师",
@@ -15,7 +15,7 @@
       "detail_badges": [
         {
           "badge_status": "passed",
-          "description": "知势榜教育校园领域影响力榜答主",
+          "description": "知势榜教育校园领域影响力榜上榜答主",
           "detail_type": "super_activity",
           "icon": "https://picx.zhimg.com/v2-4a07bc69c4bb04444721f35b32125c75_l.png?source=32738c0c",
           "night_icon": "https://picx.zhimg.com/v2-4a07bc69c4bb04444721f35b32125c75_l.png?source=32738c0c",
@@ -24,9 +24,9 @@
               "avatar_path": "",
               "avatar_url": "",
               "description": "",
-              "id": "27",
-              "name": "知势榜8月",
-              "priority": 27,
+              "id": "31",
+              "name": "知势榜10月",
+              "priority": 31,
               "token": "",
               "type": "content_potential_category",
               "url": ""
@@ -41,18 +41,18 @@
           "description": "信息技术行业 算法工程师",
           "detail_type": "identity_people",
           "icon": "https://picx.zhimg.com/v2-2ddc5cc683982648f6f123616fb4ec09_l.png?source=32738c0c",
-          "night_icon": "https://picx.zhimg.com/v2-2ddc5cc683982648f6f123616fb4ec09_l.png?source=32738c0c",
+          "night_icon": "https://pica.zhimg.com/v2-2ddc5cc683982648f6f123616fb4ec09_l.png?source=32738c0c",
           "sources": [],
           "title": "已认证的个人",
           "type": "identity",
           "url": "https://zhuanlan.zhihu.com/p/96956163"
         }
       ],
-      "icon": "https://pic1.zhimg.com/v2-27bfcba90e66db79ce8768ab807e017e_l.png?source=32738c0c",
+      "icon": "https://picx.zhimg.com/v2-27bfcba90e66db79ce8768ab807e017e_l.png?source=32738c0c",
       "merged_badges": [
         {
           "badge_status": "passed",
-          "description": "知势榜教育校园领域影响力榜答主",
+          "description": "知势榜教育校园领域影响力榜上榜答主",
           "detail_type": "best",
           "icon": "",
           "night_icon": "",
@@ -73,8 +73,8 @@
           "url": "https://zhuanlan.zhihu.com/p/96956163"
         }
       ],
-      "night_icon": "https://pic1.zhimg.com/v2-27bfcba90e66db79ce8768ab807e017e_l.png?source=32738c0c",
-      "title": "知势榜教育校园领域影响力榜答主"
+      "night_icon": "https://pica.zhimg.com/v2-27bfcba90e66db79ce8768ab807e017e_l.png?source=32738c0c",
+      "title": "知势榜教育校园领域影响力榜上榜答主"
     },
     "gender": -1,
     "headline": "学校≠教育≠技能；文凭溢价=80%信号传递+20%人力资本",
@@ -104,15 +104,14 @@
   "force_login_when_click_read_more": false,
   "id": "83386424539",
   "is_collapsed": false,
-  "is_contain_ai_content": false,
   "is_copyable": true,
   "is_jump_native": false,
   "link_card_info": {
-    "https://www.zhihu.com/question/455294201/answer/1841787052": "{\"card_type\":\"card_1\",\"display\":{\"title\":\"如何看待哈工大深圳禁止请假实习？\",\"card_open_url\":\"https://www.zhihu.com/question/455294201/answer/1841787052\",\"desc\":\"171 赞同 · 34 评论 \\u003ca class=\\\"tag type_a\\\"\\u003e回答\\u003c/a\\u003e\",\"content\":\"\\u003ca class=\\\"text normal/bold\\\" data-color=\\\"#444444\\\" data-night-color=\\\"#D3D3D3\\\"\\u003eThoughts Memo:\\u003c/a\\u003e 支持学长学姐们维权：哈工大深圳硕博宿舍搬迁情况跟进 一边提供实习请假文件，一边不许实习请假，一边还要查出勤，警告取消考试资格…服了 唉，重修如果和当前课程冲突了，都能办免听，不知道为什么实习请假就不能批准了。 下半年就秋招了，没有个实习经历怎么才能不被挂？ 也不是不顾学习，大二下疫情期间都是自学，最后考试还是过了。 我平时上课也是做自己的安排，为了出勤就一定要走这个形式吗？ 想想自己提这个问题，这届就…\",\"image\":{\"image_url\":\"https://pic1.zhimg.com/v2-7931b798b15a98713254843e0ba94765.jpg?source=7e7ef6e2\\u0026needBackground=1\",\"ratio\":1,\"is_video\":false},\"bg_type\":\"dark\"},\"source\":{\"content_type\":\"ANSWER\",\"content_id\":\"1841787052\"},\"za_data\":{\"attach_info\":\"\"}}",
-    "https://zhuanlan.zhihu.com/p/16471087476": "{\"card_type\":\"card_1\",\"display\":{\"title\":\"在线学徒制\",\"card_open_url\":\"https://zhuanlan.zhihu.com/p/16471087476\",\"desc\":\"98 赞同 · 4 评论 \\u003ca class=\\\"tag type_a\\\"\\u003e文章\\u003c/a\\u003e\",\"content\":\"\\u003ca class=\\\"text normal/bold\\\" data-color=\\\"#444444\\\" data-night-color=\\\"#D3D3D3\\\"\\u003eThoughts Memo:\\u003c/a\\u003e 最根本的学习情境是，一个人通过协助另一个真正知道自己在做什么的人来学习。 ——Christopher Alexander，《模式语言》人类在进化过程中形成了一种能力，能够习得他们所生活的社区中普遍应用的技能。 如果这个观点是正确的，或者至少十分接近事实，那么教育的目标就应该是确保尽可能多的人能够融入到具有专业技能的社区中。我们应该尽可能地将学习者从 学校环境中解放出来——在那里，能力不足的人被同样能力不足的人包围，并因…\",\"image\":{\"image_url\":\"https://pica.zhimg.com/v2-49413795c68519555cb9af03c5bb2d61_r.jpg?source=172ae18b\",\"ratio\":1,\"is_video\":false},\"bg_type\":\"dark\"},\"source\":{\"content_type\":\"ARTICLE\",\"content_id\":\"16471087476\"},\"za_data\":{\"attach_info\":\"\"}}",
+    "https://www.zhihu.com/question/455294201/answer/1841787052": "{\"card_type\":\"card_1\",\"display\":{\"title\":\"如何看待哈工大深圳禁止请假实习？\",\"card_open_url\":\"https://www.zhihu.com/question/455294201/answer/1841787052\",\"desc\":\"188 赞同 · 34 评论 \\u003ca class=\\\"tag type_a\\\"\\u003e回答\\u003c/a\\u003e\",\"content\":\"\\u003ca class=\\\"text normal/bold\\\" data-color=\\\"#444444\\\" data-night-color=\\\"#D3D3D3\\\"\\u003eThoughts Memo:\\u003c/a\\u003e 支持学长学姐们维权：哈工大深圳硕博宿舍搬迁情况跟进 一边提供实习请假文件，一边不许实习请假，一边还要查出勤，警告取消考试资格…服了 唉，重修如果和当前课程冲突了，都能办免听，不知道为什么实习请假就不能批准了。 下半年就秋招了，没有个实习经历怎么才能不被挂？ 也不是不顾学习，大二下疫情期间都是自学，最后考试还是过了。 我平时上课也是做自己的安排，为了出勤就一定要走这个形式吗？ 想想自己提这个问题，这届就…\",\"image\":{\"image_url\":\"https://picx.zhimg.com/v2-7931b798b15a98713254843e0ba94765.jpg?source=7e7ef6e2\\u0026needBackground=1\",\"ratio\":1,\"is_video\":false},\"bg_type\":\"dark\"},\"source\":{\"content_type\":\"ANSWER\",\"content_id\":\"1841787052\"},\"za_data\":{\"attach_info\":\"\"}}",
+    "https://zhuanlan.zhihu.com/p/16471087476": "{\"card_type\":\"card_1\",\"display\":{\"title\":\"在线学徒制\",\"card_open_url\":\"https://zhuanlan.zhihu.com/p/16471087476\",\"desc\":\"110 赞同 · 4 评论 \\u003ca class=\\\"tag type_a\\\"\\u003e文章\\u003c/a\\u003e\",\"content\":\"\\u003ca class=\\\"text normal/bold\\\" data-color=\\\"#444444\\\" data-night-color=\\\"#D3D3D3\\\"\\u003eThoughts Memo:\\u003c/a\\u003e 最根本的学习情境是，一个人通过协助另一个真正知道自己在做什么的人来学习。 ——Christopher Alexander，《模式语言》人类在进化过程中形成了一种能力，能够习得他们所生活的社区中普遍应用的技能。 如果这个观点是正确的，或者至少十分接近事实，那么教育的目标就应该是确保尽可能多的人能够融入到具有专业技能的社区中。我们应该尽可能地将学习者从 学校环境中解放出来——在那里，能力不足的人被同样能力不足的人包围，并因…\",\"image\":{\"image_url\":\"https://picx.zhimg.com/v2-49413795c68519555cb9af03c5bb2d61_r.jpg?source=172ae18b\",\"ratio\":1,\"is_video\":false},\"bg_type\":\"dark\"},\"source\":{\"content_type\":\"ARTICLE\",\"content_id\":\"16471087476\"},\"za_data\":{\"attach_info\":\"\"}}",
     "https://zhuanlan.zhihu.com/p/16801176311": "{\"card_type\":\"card_1\",\"display\":{\"title\":\"AI 导师将受到文化的掣肘\",\"card_open_url\":\"https://zhuanlan.zhihu.com/p/16801176311\",\"desc\":\"43 赞同 · 3 评论 \\u003ca class=\\\"tag type_a\\\"\\u003e文章\\u003c/a\\u003e\",\"content\":\"\\u003ca class=\\\"text normal/bold\\\" data-color=\\\"#444444\\\" data-night-color=\\\"#D3D3D3\\\"\\u003eThoughts Memo:\\u003c/a\\u003e 又名：Puntas Arenas[1] 的公牛随着新一代人工智能的崛起，为每个孩子配备专属导师这一由来已久的梦想突然变得触手可及。然而，尽管这一前景令人振奋，每当我看到那些宣称 AI 将彻底变革教育的人们欢欣鼓舞的样子，我总会不由自主地想起 Bruce Chatwin 在《巴塔哥尼亚迷梦》一书中讲述的那个关于公牛的故事。 这是一个由一位心怀怨愤的老妇人讲述的故事，描绘了 20 世纪 60 年代智利政府在 Puntas Arenas 建立示范农场的荒诞尝试…\",\"image\":{\"image_url\":\"https://picx.zhimg.com/v2-3fbad3d289692f9ae4bb5260af9d07a6_r.jpg?source=172ae18b\",\"ratio\":1,\"is_video\":false},\"bg_type\":\"dark\"},\"source\":{\"content_type\":\"ARTICLE\",\"content_id\":\"16801176311\"},\"za_data\":{\"attach_info\":\"\"}}",
-    "https://zhuanlan.zhihu.com/p/18159574293": "{\"card_type\":\"card_1\",\"display\":{\"title\":\"第四章 核心技术：知识图谱\",\"card_open_url\":\"https://zhuanlan.zhihu.com/p/18159574293\",\"desc\":\"84 赞同 · 28 评论 \\u003ca class=\\\"tag type_a\\\"\\u003e文章\\u003c/a\\u003e\",\"content\":\"\\u003ca class=\\\"text normal/bold\\\" data-color=\\\"#444444\\\" data-night-color=\\\"#D3D3D3\\\"\\u003eThoughts Memo:\\u003c/a\\u003e ⠀⠀⠀ 摘要：为了设计课程安排，以及方便基于算法做出决策，Math Academy 构建了一张知识图谱，涵盖了数千个主题，覆盖了四年级到大学本科的数学知识。通过这张图谱，Math Academy 能让每个学生都达到各自的「知识边界」，填补基础知识的不足，通过精熟学习来拓展学生的知识储备，在必要时则提供间隔复习和补救性复习，并利用知识间的「包含」关系来大幅提升学习速度。理解知识图谱| 关联主题和前置知识要理解 Math Acade…\",\"image\":{\"image_url\":\"https://picx.zhimg.com/v2-b009b7042eb02ffc037c80a53d8a39ca_r.jpg?source=172ae18b\",\"ratio\":1,\"is_video\":false},\"bg_type\":\"dark\"},\"source\":{\"content_type\":\"ARTICLE\",\"content_id\":\"18159574293\"},\"za_data\":{\"attach_info\":\"\"}}",
-    "https://zhuanlan.zhihu.com/p/711526074": "{\"card_type\":\"card_1\",\"display\":{\"title\":\"教育和学习无关\",\"card_open_url\":\"https://zhuanlan.zhihu.com/p/711526074\",\"desc\":\"237 赞同 · 15 评论 \\u003ca class=\\\"tag type_a\\\"\\u003e文章\\u003c/a\\u003e\",\"content\":\"\\u003ca class=\\\"text normal/bold\\\" data-color=\\\"#444444\\\" data-night-color=\\\"#D3D3D3\\\"\\u003eThoughts Memo:\\u003c/a\\u003e 一些唾手可得的事例表明，教育系统并非以优化学习为宗旨。译者按这篇文章的作者在十多年前就收集了大量可以改进教育系统的方法。 但他发现，绝大多数能够改善学生学习的方案并没有得到重视和实施。 可以说，教育系统上面的大人物并不关心学生有没有在高效学习。 作者参考的文献和网址加起来约有七十多条，欢迎各位读者在论证教育相关问题时引用。 Philip Greenspun（美国知名计算机科学家、教育家）专为教学而生 Washington Mont…\",\"image\":{\"image_url\":\"https://picx.zhimg.com/v2-e8f440473862ab2e64f5d7472fc3cfc1_r.jpg?source=172ae18b\",\"ratio\":1,\"is_video\":false},\"bg_type\":\"dark\"},\"source\":{\"content_type\":\"ARTICLE\",\"content_id\":\"711526074\"},\"za_data\":{\"attach_info\":\"\"}}"
+    "https://zhuanlan.zhihu.com/p/18159574293": "{\"card_type\":\"card_1\",\"display\":{\"title\":\"第四章 核心技术：知识图谱\",\"card_open_url\":\"https://zhuanlan.zhihu.com/p/18159574293\",\"desc\":\"91 赞同 · 28 评论 \\u003ca class=\\\"tag type_a\\\"\\u003e文章\\u003c/a\\u003e\",\"content\":\"\\u003ca class=\\\"text normal/bold\\\" data-color=\\\"#444444\\\" data-night-color=\\\"#D3D3D3\\\"\\u003eThoughts Memo:\\u003c/a\\u003e ⠀⠀⠀ 摘要：为了设计课程安排，以及方便基于算法做出决策，Math Academy 构建了一张知识图谱，涵盖了数千个主题，覆盖了四年级到大学本科的数学知识。通过这张图谱，Math Academy 能让每个学生都达到各自的「知识边界」，填补基础知识的不足，通过精熟学习来拓展学生的知识储备，在必要时则提供间隔复习和补救性复习，并利用知识间的「包含」关系来大幅提升学习速度。理解知识图谱| 关联主题和前置知识要理解 Math Acade…\",\"image\":{\"image_url\":\"https://picx.zhimg.com/v2-b009b7042eb02ffc037c80a53d8a39ca_r.jpg?source=172ae18b\",\"ratio\":1,\"is_video\":false},\"bg_type\":\"dark\"},\"source\":{\"content_type\":\"ARTICLE\",\"content_id\":\"18159574293\"},\"za_data\":{\"attach_info\":\"\"}}",
+    "https://zhuanlan.zhihu.com/p/711526074": "{\"card_type\":\"card_1\",\"display\":{\"title\":\"教育和学习无关\",\"card_open_url\":\"https://zhuanlan.zhihu.com/p/711526074\",\"desc\":\"268 赞同 · 15 评论 \\u003ca class=\\\"tag type_a\\\"\\u003e文章\\u003c/a\\u003e\",\"content\":\"\\u003ca class=\\\"text normal/bold\\\" data-color=\\\"#444444\\\" data-night-color=\\\"#D3D3D3\\\"\\u003eThoughts Memo:\\u003c/a\\u003e 一些唾手可得的事例表明，教育系统并非以优化学习为宗旨。译者按这篇文章的作者在十多年前就收集了大量可以改进教育系统的方法。 但他发现，绝大多数能够改善学生学习的方案并没有得到重视和实施。 可以说，教育系统上面的大人物并不关心学生有没有在高效学习。 作者参考的文献和网址加起来约有七十多条，欢迎各位读者在论证教育相关问题时引用。 Philip Greenspun（美国知名计算机科学家、教育家）专为教学而生 Washington Mont…\",\"image\":{\"image_url\":\"https://picx.zhimg.com/v2-e8f440473862ab2e64f5d7472fc3cfc1_r.jpg?source=172ae18b\",\"ratio\":1,\"is_video\":false},\"bg_type\":\"dark\"},\"source\":{\"content_type\":\"ARTICLE\",\"content_id\":\"711526074\"},\"za_data\":{\"attach_info\":\"\"}}"
   },
   "podcast_audio_enter": {
     "action_url": "zhihu://podcast/audio_player/0?contentId=83386424539&contentType=answer&subType=&entrance=detail_page",

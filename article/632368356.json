@@ -11,11 +11,11 @@
   "created": 1685073625,
   "updated": 1685073693,
   "author": {
-    "is_followed": true,
-    "avatar_url_template": "https://picx.zhimg.com/v2-d571786b77078321f5f6ef92f4967877.jpg?source=172ae18b",
+    "is_followed": false,
+    "avatar_url_template": "https://picx.zhimg.com/v2-9796ebe52ff0c65c579f5fd38297bab8.jpg?source=172ae18b",
     "uid": "592323397158703104",
     "user_type": "people",
-    "is_following": true,
+    "is_following": false,
     "url_token": "L.M.Sherlock",
     "id": "4c592f496dc33822b560b382907ff1d0",
     "description": "欢迎关注 Thoughts Memo 汉化组！我们关注的话题包括但不限于认知科学、知识工作、学习方法、学校教育、理性思考、儿童权利，目前已经完成翻译 1400 多篇文章。\n\n加入汉化组：https://paratranz.cn/projects/3131",
@@ -24,7 +24,7 @@
     "headline": "学校≠教育≠技能；文凭溢价=80%信号传递+20%人力资本",
     "gender": -1,
     "url": "https://api.zhihu.com/people/4c592f496dc33822b560b382907ff1d0",
-    "avatar_url": "https://picx.zhimg.com/v2-d571786b77078321f5f6ef92f4967877_l.jpg?source=172ae18b",
+    "avatar_url": "https://pica.zhimg.com/v2-9796ebe52ff0c65c579f5fd38297bab8_l.jpg?source=172ae18b",
     "is_org": false,
     "type": "people",
     "badge": [
@@ -35,13 +35,13 @@
       }
     ],
     "badge_v2": {
-      "title": "知势榜教育校园领域影响力榜答主",
+      "title": "知势榜教育校园领域影响力榜上榜答主",
       "merged_badges": [
         {
           "type": "best",
           "detail_type": "best",
           "title": "社区成就",
-          "description": "知势榜教育校园领域影响力榜答主",
+          "description": "知势榜教育校园领域影响力榜上榜答主",
           "url": "",
           "sources": [],
           "icon": "",
@@ -65,23 +65,23 @@
           "type": "reward",
           "detail_type": "super_activity",
           "title": "社区成就",
-          "description": "知势榜教育校园领域影响力榜答主",
+          "description": "知势榜教育校园领域影响力榜上榜答主",
           "url": "",
           "sources": [
             {
-              "id": "27",
+              "id": "31",
               "token": "",
               "type": "content_potential_category",
               "url": "",
-              "name": "知势榜8月",
+              "name": "知势榜10月",
               "avatar_path": "",
               "avatar_url": "",
               "description": "",
-              "priority": 27
+              "priority": 31
             }
           ],
           "icon": "https://pic1.zhimg.com/v2-4a07bc69c4bb04444721f35b32125c75_l.png?source=32738c0c",
-          "night_icon": "https://picx.zhimg.com/v2-4a07bc69c4bb04444721f35b32125c75_l.png?source=32738c0c",
+          "night_icon": "https://pic1.zhimg.com/v2-4a07bc69c4bb04444721f35b32125c75_l.png?source=32738c0c",
           "badge_status": "passed"
         },
         {
@@ -91,8 +91,8 @@
           "description": "信息技术行业 算法工程师",
           "url": "https://zhuanlan.zhihu.com/p/96956163",
           "sources": [],
-          "icon": "https://pic1.zhimg.com/v2-2ddc5cc683982648f6f123616fb4ec09_l.png?source=32738c0c",
-          "night_icon": "https://pic1.zhimg.com/v2-2ddc5cc683982648f6f123616fb4ec09_l.png?source=32738c0c",
+          "icon": "https://picx.zhimg.com/v2-2ddc5cc683982648f6f123616fb4ec09_l.png?source=32738c0c",
+          "night_icon": "https://pica.zhimg.com/v2-2ddc5cc683982648f6f123616fb4ec09_l.png?source=32738c0c",
           "badge_status": "passed"
         }
       ],
@@ -132,27 +132,27 @@
       "name": "学校教育"
     }
   ],
-  "voteup_count": 4985,
-  "voting": 1,
+  "voteup_count": 5120,
+  "voting": 0,
   "heavy_up_status": "allow_heavy_up",
   "column": {
     "description": "该专栏翻译有关记忆，学习，睡眠，创造力，解决问题，脑科学，健康和教育的文章",
-    "can_manage": false,
+    "can_manage": true,
     "intro": "现代学校教育系统批判",
     "is_following": false,
     "url_token": "supermemo-guru-cn",
     "id": "supermemo-guru-cn",
-    "articles_count": 356,
+    "articles_count": 399,
     "accept_submission": true,
     "title": "学校教育问题",
     "url": "https://api.zhihu.com/columns/supermemo-guru-cn",
     "comment_permission": "all",
     "created": 1530510592,
     "updated": 1751810952,
-    "image_url": "https://pic1.zhimg.com/v2-597185044fc216b1f6b0cf3d55439dbb_720w.jpg?source=172ae18b",
+    "image_url": "https://pica.zhimg.com/v2-597185044fc216b1f6b0cf3d55439dbb_720w.jpg?source=172ae18b",
     "author": {
       "is_followed": false,
-      "avatar_url_template": "https://pica.zhimg.com/v2-d571786b77078321f5f6ef92f4967877.jpg?source=172ae18b",
+      "avatar_url_template": "https://picx.zhimg.com/v2-9796ebe52ff0c65c579f5fd38297bab8.jpg?source=172ae18b",
       "uid": "592323397158703104",
       "user_type": "people",
       "is_following": false,
@@ -164,7 +164,7 @@
       "headline": "学校≠教育≠技能；文凭溢价=80%信号传递+20%人力资本",
       "gender": -1,
       "url": "https://api.zhihu.com/people/4c592f496dc33822b560b382907ff1d0",
-      "avatar_url": "https://picx.zhimg.com/v2-d571786b77078321f5f6ef92f4967877_l.jpg?source=172ae18b",
+      "avatar_url": "https://picx.zhimg.com/v2-9796ebe52ff0c65c579f5fd38297bab8_l.jpg?source=172ae18b",
       "is_org": false,
       "type": "people",
       "badge_v2": {
@@ -175,11 +175,11 @@
         "night_icon": ""
       }
     },
-    "followers": 1363,
+    "followers": 1950,
     "type": "column",
     "column_type": "normal"
   },
-  "comment_count": 281,
+  "comment_count": 287,
   "contributions": [
     {
       "id": 45383428,
@@ -187,22 +187,22 @@
       "type": "first_publish",
       "column": {
         "description": "该专栏翻译有关记忆，学习，睡眠，创造力，解决问题，脑科学，健康和教育的文章",
-        "can_manage": false,
+        "can_manage": true,
         "intro": "现代学校教育系统批判",
         "is_following": false,
         "url_token": "supermemo-guru-cn",
         "id": "supermemo-guru-cn",
-        "articles_count": 356,
+        "articles_count": 399,
         "accept_submission": true,
         "title": "学校教育问题",
         "url": "https://api.zhihu.com/columns/supermemo-guru-cn",
         "comment_permission": "all",
         "created": 1530510592,
         "updated": 1751810952,
-        "image_url": "https://pic1.zhimg.com/v2-597185044fc216b1f6b0cf3d55439dbb_720w.jpg?source=172ae18b",
+        "image_url": "https://pica.zhimg.com/v2-597185044fc216b1f6b0cf3d55439dbb_720w.jpg?source=172ae18b",
         "author": {
           "is_followed": false,
-          "avatar_url_template": "https://pica.zhimg.com/v2-d571786b77078321f5f6ef92f4967877.jpg?source=172ae18b",
+          "avatar_url_template": "https://picx.zhimg.com/v2-9796ebe52ff0c65c579f5fd38297bab8.jpg?source=172ae18b",
           "uid": "592323397158703104",
           "user_type": "people",
           "is_following": false,
@@ -214,7 +214,7 @@
           "headline": "学校≠教育≠技能；文凭溢价=80%信号传递+20%人力资本",
           "gender": -1,
           "url": "https://api.zhihu.com/people/4c592f496dc33822b560b382907ff1d0",
-          "avatar_url": "https://picx.zhimg.com/v2-d571786b77078321f5f6ef92f4967877_l.jpg?source=172ae18b",
+          "avatar_url": "https://picx.zhimg.com/v2-9796ebe52ff0c65c579f5fd38297bab8_l.jpg?source=172ae18b",
           "is_org": false,
           "type": "people",
           "badge_v2": {
@@ -225,7 +225,7 @@
             "night_icon": ""
           }
         },
-        "followers": 1363,
+        "followers": 1950,
         "type": "column",
         "column_type": "normal"
       }
@@ -251,7 +251,7 @@
         "image_url": "https://picx.zhimg.com/v2-c5be1695771c4f9b442b5bde56e5e8e0_720w.jpg?source=172ae18b",
         "author": {
           "is_followed": false,
-          "avatar_url_template": "https://pic1.zhimg.com/v2-f04b0db6d357728a99f40fb58cdcc69b.jpg?source=172ae18b",
+          "avatar_url_template": "https://picx.zhimg.com/v2-f04b0db6d357728a99f40fb58cdcc69b.jpg?source=172ae18b",
           "uid": "1216785584855085056",
           "user_type": "people",
           "is_following": false,
@@ -290,14 +290,14 @@
         "is_following": false,
         "url_token": "c_1413843246867484672",
         "id": "c_1413843246867484672",
-        "articles_count": 71,
+        "articles_count": 74,
         "accept_submission": false,
         "title": "华夏",
         "url": "https://api.zhihu.com/columns/c_1413843246867484672",
         "comment_permission": "all",
         "created": 1629866498,
         "updated": 1629866498,
-        "image_url": "https://pic1.zhimg.com/v2-c5be1695771c4f9b442b5bde56e5e8e0_720w.jpg?source=172ae18b",
+        "image_url": "https://picx.zhimg.com/v2-c5be1695771c4f9b442b5bde56e5e8e0_720w.jpg?source=172ae18b",
         "author": {
           "is_followed": false,
           "avatar_url_template": "https://pic1.zhimg.com/v2-55d2fb0218ed0afe3197208e78177e4d.jpg?source=172ae18b",
@@ -345,11 +345,12 @@
   "reason": "",
   "annotation_action": [],
   "can_tip": false,
+  "can_open_tipjar": true,
   "tipjarors_count": 0,
   "is_labeled": true,
   "has_publishing_draft": false,
-  "is_favorited": false,
-  "favlists_count": 3783,
+  "is_favorited": true,
+  "favlists_count": 3878,
   "is_normal": true,
   "status": 0,
   "activity_topping_info": {
@@ -369,34 +370,9 @@
   "mcn_fp_show": -1,
   "is_visible": true,
   "is_liked": false,
-  "liked_count": 2565,
+  "liked_count": 2741,
   "has_column": true,
   "republishers": [
-    {
-      "is_followed": false,
-      "avatar_url_template": "https://pic1.zhimg.com/v2-f04b0db6d357728a99f40fb58cdcc69b.jpg?source=172ae18b",
-      "uid": "1216785584855085056",
-      "user_type": "people",
-      "is_following": false,
-      "url_token": "le-tong-xue-22",
-      "id": "a3d415295076907245f299f78ea4713d",
-      "description": "没什么好说的",
-      "name": "乐同学",
-      "is_advertiser": false,
-      "headline": "理科男一枚",
-      "gender": -1,
-      "url": "https://api.zhihu.com/people/a3d415295076907245f299f78ea4713d",
-      "avatar_url": "https://picx.zhimg.com/v2-f04b0db6d357728a99f40fb58cdcc69b_l.jpg?source=172ae18b",
-      "is_org": false,
-      "type": "people",
-      "badge_v2": {
-        "title": "",
-        "merged_badges": [],
-        "detail_badges": [],
-        "icon": "",
-        "night_icon": ""
-      }
-    },
     {
       "is_followed": false,
       "avatar_url_template": "https://pic1.zhimg.com/v2-55d2fb0218ed0afe3197208e78177e4d.jpg?source=172ae18b",
@@ -421,11 +397,36 @@
         "icon": "",
         "night_icon": ""
       }
+    },
+    {
+      "is_followed": false,
+      "avatar_url_template": "https://picx.zhimg.com/v2-f04b0db6d357728a99f40fb58cdcc69b.jpg?source=172ae18b",
+      "uid": "1216785584855085056",
+      "user_type": "people",
+      "is_following": false,
+      "url_token": "le-tong-xue-22",
+      "id": "a3d415295076907245f299f78ea4713d",
+      "description": "没什么好说的",
+      "name": "乐同学",
+      "is_advertiser": false,
+      "headline": "理科男一枚",
+      "gender": -1,
+      "url": "https://api.zhihu.com/people/a3d415295076907245f299f78ea4713d",
+      "avatar_url": "https://picx.zhimg.com/v2-f04b0db6d357728a99f40fb58cdcc69b_l.jpg?source=172ae18b",
+      "is_org": false,
+      "type": "people",
+      "badge_v2": {
+        "title": "",
+        "merged_badges": [],
+        "detail_badges": [],
+        "icon": "",
+        "night_icon": ""
+      }
     }
   ],
   "is_new_link_card": true,
   "emoji_reaction": {
-    "like_count": 2565,
+    "like_count": 2741,
     "like_has_set": false
   },
   "ab_param": {
@@ -448,14 +449,14 @@
   "reaction_instruction": {},
   "reaction": {
     "statistics": {
-      "up_vote_count": 4985,
-      "down_vote_count": 46,
-      "like_count": 2565,
-      "comment_count": 281,
+      "up_vote_count": 5120,
+      "down_vote_count": 47,
+      "like_count": 2741,
+      "comment_count": 287,
       "share_count": 0,
       "play_count": 0,
       "interest_play_count": 0,
-      "favorites": 3783,
+      "favorites": 3878,
       "pv_count": 0,
       "bullet_count": 0,
       "applaud_count": 0,
@@ -470,18 +471,18 @@
       "republishers": []
     },
     "relation": {
-      "is_author": false,
-      "vote": "UP",
+      "is_author": true,
+      "vote": "Neutral",
       "liked": false,
       "img_liked": {
         "v2-5527204821bd056b642d1821677d9497": false
       },
-      "faved": false,
+      "faved": true,
       "following": false,
       "subcribed": false,
       "is_navigator_vote": false,
       "current_user_is_navigator": false,
-      "vote_next_step": "vote"
+      "vote_next_step": ""
     },
     "image_reactions": {
       "v2-5527204821bd056b642d1821677d9497": {
@@ -507,53 +508,6 @@
     "action_url": "zhihu://podcast/audio_player/2376247470?contentId=632368356&contentType=article"
   },
   "endorsements": [
-    {
-      "elements": [
-        {
-          "type": "IMAGE",
-          "image_key": "zhicon_icon_24_column_fill",
-          "image_color": {
-            "alpha": 1,
-            "group": "GBL01A"
-          },
-          "width": 16,
-          "height": 16
-        },
-        {
-          "type": "TEXT",
-          "content": "收录于 · 学校教育问题",
-          "font_size": 13,
-          "font_color": {
-            "alpha": 1,
-            "group": "GBL01A"
-          },
-          "is_bold": false,
-          "max_line": 1
-        },
-        {
-          "type": "IMAGE",
-          "image_key": "zhicon_icon_16_arrow_right",
-          "image_color": {
-            "alpha": 1,
-            "group": "GBL01A"
-          },
-          "width": 12,
-          "height": 12
-        }
-      ],
-      "sub_elements": [],
-      "sub_elements_type": "DESCRIPTION",
-      "background_color": {
-        "alpha": 0.08,
-        "group": "GBL01A"
-      },
-      "action_url": "https://www.zhihu.com/column/supermemo-guru-cn",
-      "za": {
-        "block_text": "Column",
-        "type": "text",
-        "text": "收录于 · 学校教育问题"
-      }
-    },
     {
       "elements": [
         {
@@ -621,6 +575,53 @@
         "type": "text",
         "text": ""
       }
+    },
+    {
+      "elements": [
+        {
+          "type": "IMAGE",
+          "image_key": "zhicon_icon_24_column_fill",
+          "image_color": {
+            "alpha": 1,
+            "group": "GBL01A"
+          },
+          "width": 16,
+          "height": 16
+        },
+        {
+          "type": "TEXT",
+          "content": "收录于 · 学校教育问题",
+          "font_size": 13,
+          "font_color": {
+            "alpha": 1,
+            "group": "GBL01A"
+          },
+          "is_bold": false,
+          "max_line": 1
+        },
+        {
+          "type": "IMAGE",
+          "image_key": "zhicon_icon_16_arrow_right",
+          "image_color": {
+            "alpha": 1,
+            "group": "GBL01A"
+          },
+          "width": 12,
+          "height": 12
+        }
+      ],
+      "sub_elements": [],
+      "sub_elements_type": "DESCRIPTION",
+      "background_color": {
+        "alpha": 0.08,
+        "group": "GBL01A"
+      },
+      "action_url": "https://www.zhihu.com/column/supermemo-guru-cn",
+      "za": {
+        "block_text": "Column",
+        "type": "text",
+        "text": "收录于 · 学校教育问题"
+      }
     }
   ],
   "segment_infos": [
@@ -633,14 +634,26 @@
           "end_index": 61,
           "seg_info": {
             "seg_ids": [
-              "1646168420021108736"
+              "2078091436638068997",
+              "2078192770552959253",
+              "2084929554204845173",
+              "2041947807876108766",
+              "2078111240455467422",
+              "2078166675883610662",
+              "2085743212057122568",
+              "1994522124732362854",
+              "2078067942684637001",
+              "2081845309223727498",
+              "1646168420021108736",
+              "2047482792876025432"
             ],
             "is_like": false,
-            "like_count": 79,
-            "comment_count": 0,
+            "like_count": 87,
+            "comment_count": 3,
             "my_comment_count": 0,
             "is_span": true
-          }
+          },
+          "is_annotation": false
         }
       ]
     },
@@ -653,14 +666,26 @@
           "end_index": 21,
           "seg_info": {
             "seg_ids": [
-              "1646168420021108736"
+              "2078091436638068997",
+              "2078192770552959253",
+              "2084929554204845173",
+              "2041947807876108766",
+              "2078111240455467422",
+              "2078166675883610662",
+              "2085743212057122568",
+              "1994522124732362854",
+              "2078067942684637001",
+              "2081845309223727498",
+              "1646168420021108736",
+              "2047482792876025432"
             ],
             "is_like": false,
-            "like_count": 79,
-            "comment_count": 0,
+            "like_count": 87,
+            "comment_count": 3,
             "my_comment_count": 0,
             "is_span": true
-          }
+          },
+          "is_annotation": false
         }
       ]
     },
@@ -673,14 +698,26 @@
           "end_index": 45,
           "seg_info": {
             "seg_ids": [
-              "1646168420021108736"
+              "2078091436638068997",
+              "2078192770552959253",
+              "2084929554204845173",
+              "2041947807876108766",
+              "2078111240455467422",
+              "2078166675883610662",
+              "2085743212057122568",
+              "1994522124732362854",
+              "2078067942684637001",
+              "2081845309223727498",
+              "1646168420021108736",
+              "2047482792876025432"
             ],
             "is_like": false,
-            "like_count": 79,
-            "comment_count": 0,
+            "like_count": 87,
+            "comment_count": 3,
             "my_comment_count": 0,
             "is_span": true
-          }
+          },
+          "is_annotation": false
         }
       ]
     },
@@ -693,14 +730,15 @@
           "end_index": 52,
           "seg_info": {
             "seg_ids": [
-              "1645775851475169280"
+              "1998335379774916022"
             ],
             "is_like": false,
-            "like_count": 119,
+            "like_count": 130,
             "comment_count": 0,
             "my_comment_count": 0,
             "is_span": false
-          }
+          },
+          "is_annotation": false
         }
       ]
     },
@@ -713,14 +751,35 @@
           "end_index": 98,
           "seg_info": {
             "seg_ids": [
-              "1645582228909342720"
+              "2078166754329740642",
+              "2083957333030392059",
+              "2086787808627275120",
+              "2011494090181714079",
+              "2078402999857297181",
+              "1645582228909342720",
+              "2079838891327206016",
+              "2081530743130416447",
+              "2056880869286081499",
+              "2047482933242499356",
+              "2081747655185666447",
+              "2078150985168466909",
+              "2084776834072306125",
+              "2032544586187420048",
+              "2084929605601857859",
+              "1996154570993317815",
+              "2085743301378977835",
+              "1997821600297407047",
+              "2078092043767890656",
+              "1998333974968295584",
+              "2078122344162275877"
             ],
             "is_like": false,
-            "like_count": 163,
-            "comment_count": 0,
+            "like_count": 181,
+            "comment_count": 2,
             "my_comment_count": 0,
             "is_span": true
-          }
+          },
+          "is_annotation": false
         }
       ]
     },
@@ -733,14 +792,35 @@
           "end_index": 15,
           "seg_info": {
             "seg_ids": [
-              "1645582228909342720"
+              "2078166754329740642",
+              "2083957333030392059",
+              "2086787808627275120",
+              "2011494090181714079",
+              "2078402999857297181",
+              "1645582228909342720",
+              "2079838891327206016",
+              "2081530743130416447",
+              "2056880869286081499",
+              "2047482933242499356",
+              "2081747655185666447",
+              "2078150985168466909",
+              "2084776834072306125",
+              "2032544586187420048",
+              "2084929605601857859",
+              "1996154570993317815",
+              "2085743301378977835",
+              "1997821600297407047",
+              "2078092043767890656",
+              "1998333974968295584",
+              "2078122344162275877"
             ],
             "is_like": false,
-            "like_count": 163,
-            "comment_count": 0,
+            "like_count": 181,
+            "comment_count": 2,
             "my_comment_count": 0,
             "is_span": true
-          }
+          },
+          "is_annotation": false
         }
       ]
     },
@@ -753,14 +833,56 @@
           "end_index": 42,
           "seg_info": {
             "seg_ids": [
-              "1645582228909342720"
+              "2078166754329740642",
+              "2083957333030392059",
+              "2086787808627275120",
+              "2011494090181714079",
+              "2078402999857297181",
+              "1645582228909342720",
+              "2079838891327206016",
+              "2081530743130416447",
+              "2056880869286081499",
+              "2047482933242499356",
+              "2081747655185666447",
+              "2078150985168466909",
+              "2084776834072306125",
+              "2032544586187420048",
+              "2084929605601857859",
+              "1996154570993317815",
+              "2085743301378977835",
+              "1997821600297407047",
+              "2078092043767890656",
+              "1998333974968295584",
+              "2078122344162275877"
             ],
             "is_like": false,
-            "like_count": 163,
-            "comment_count": 0,
+            "like_count": 181,
+            "comment_count": 2,
             "my_comment_count": 0,
             "is_span": true
-          }
+          },
+          "is_annotation": false
+        }
+      ]
+    },
+    {
+      "pid": "MAqvrur4",
+      "text": "在周一班会上，班主任又在说些陈词滥调，他说：“尽管你们与竞争对手未曾谋面，但是此刻他们正在一刻不止的做题！”一个人回答：“有一个，他第四组第三排。”班主任问：“为什么他是竞争对手？你们是同学呀。”回答：“你说过竞争对手是不会睡觉的，我发现全场只有他一个人没有打瞌睡，他在做数学题。”",
+      "marks": [
+        {
+          "start_index": 102,
+          "end_index": 141,
+          "seg_info": {
+            "seg_ids": [
+              "2081531028448006479"
+            ],
+            "is_like": false,
+            "like_count": 10,
+            "comment_count": 0,
+            "my_comment_count": 0,
+            "is_span": false
+          },
+          "is_annotation": false
         }
       ]
     },
@@ -773,14 +895,29 @@
           "end_index": 17,
           "seg_info": {
             "seg_ids": [
-              "1646114090249674752"
+              "2085743516358010652",
+              "2081531042020714313",
+              "1646114090249674752",
+              "2032544734409966972",
+              "2078122480254858433",
+              "2081747724479764228",
+              "2079839016866922881",
+              "2078121982621651059",
+              "2078193035163312729",
+              "2084929672190738888",
+              "2000904999794910481",
+              "2047483049881909176",
+              "2079378664060470869",
+              "2011494239180178243",
+              "2078207265358746988"
             ],
             "is_like": false,
-            "like_count": 135,
+            "like_count": 149,
             "comment_count": 0,
             "my_comment_count": 0,
             "is_span": true
-          }
+          },
+          "is_annotation": false
         }
       ]
     },
@@ -793,14 +930,29 @@
           "end_index": 36,
           "seg_info": {
             "seg_ids": [
-              "1646114090249674752"
+              "2085743516358010652",
+              "2081531042020714313",
+              "1646114090249674752",
+              "2032544734409966972",
+              "2078122480254858433",
+              "2081747724479764228",
+              "2079839016866922881",
+              "2078121982621651059",
+              "2078193035163312729",
+              "2084929672190738888",
+              "2000904999794910481",
+              "2047483049881909176",
+              "2079378664060470869",
+              "2011494239180178243",
+              "2078207265358746988"
             ],
             "is_like": false,
-            "like_count": 135,
+            "like_count": 149,
             "comment_count": 0,
             "my_comment_count": 0,
             "is_span": true
-          }
+          },
+          "is_annotation": false
         }
       ]
     },
@@ -813,14 +965,29 @@
           "end_index": 28,
           "seg_info": {
             "seg_ids": [
-              "1646114090249674752"
+              "2085743516358010652",
+              "2081531042020714313",
+              "1646114090249674752",
+              "2032544734409966972",
+              "2078122480254858433",
+              "2081747724479764228",
+              "2079839016866922881",
+              "2078121982621651059",
+              "2078193035163312729",
+              "2084929672190738888",
+              "2000904999794910481",
+              "2047483049881909176",
+              "2079378664060470869",
+              "2011494239180178243",
+              "2078207265358746988"
             ],
             "is_like": false,
-            "like_count": 135,
+            "like_count": 149,
             "comment_count": 0,
             "my_comment_count": 0,
             "is_span": true
-          }
+          },
+          "is_annotation": false
         }
       ]
     },
@@ -833,14 +1000,29 @@
           "end_index": 35,
           "seg_info": {
             "seg_ids": [
-              "1646114090249674752"
+              "2085743516358010652",
+              "2081531042020714313",
+              "1646114090249674752",
+              "2032544734409966972",
+              "2078122480254858433",
+              "2081747724479764228",
+              "2079839016866922881",
+              "2078121982621651059",
+              "2078193035163312729",
+              "2084929672190738888",
+              "2000904999794910481",
+              "2047483049881909176",
+              "2079378664060470869",
+              "2011494239180178243",
+              "2078207265358746988"
             ],
             "is_like": false,
-            "like_count": 135,
+            "like_count": 149,
             "comment_count": 0,
             "my_comment_count": 0,
             "is_span": true
-          }
+          },
+          "is_annotation": false
         }
       ]
     },
@@ -853,18 +1035,43 @@
           "end_index": 21,
           "seg_info": {
             "seg_ids": [
+              "2081539867763275742",
+              "2084929697281065657",
               "1645809582067990528",
+              "2079839128082968620",
+              "2081531108768870719",
+              "1645884118553677824",
+              "2079378752119874380",
+              "2088735518477522919",
+              "2043096942239012537",
+              "2085743568312874667",
+              "2081524936716436768",
               "1742938333406216192",
+              "2078540062204211468",
+              "2078248795670853349",
+              "2047483066583717368",
+              "2078428023418778979",
+              "2081747783330149017",
+              "1696673175365111808",
               "1783423758180155392",
+              "1820896037960822784",
+              "2078122690632738268",
+              "1998131290541674862",
+              "1998334145919730115",
+              "1999057489405166371",
               "1774706614773153792",
-              "1645543270934585344"
+              "2078455181583323694",
+              "1774698027325984768",
+              "1645543270934585344",
+              "1661118140431081472"
             ],
             "is_like": false,
-            "like_count": 213,
-            "comment_count": 0,
+            "like_count": 236,
+            "comment_count": 1,
             "my_comment_count": 0,
             "is_span": true
-          }
+          },
+          "is_annotation": false
         }
       ]
     },
@@ -877,18 +1084,43 @@
           "end_index": 33,
           "seg_info": {
             "seg_ids": [
+              "2081539867763275742",
+              "2084929697281065657",
               "1645809582067990528",
+              "2079839128082968620",
+              "2081531108768870719",
+              "1645884118553677824",
+              "2079378752119874380",
+              "2088735518477522919",
+              "2043096942239012537",
+              "2085743568312874667",
+              "2081524936716436768",
               "1742938333406216192",
+              "2078540062204211468",
+              "2078248795670853349",
+              "2047483066583717368",
+              "2078428023418778979",
+              "2081747783330149017",
+              "1696673175365111808",
               "1783423758180155392",
+              "1820896037960822784",
+              "2078122690632738268",
+              "1998131290541674862",
+              "1998334145919730115",
+              "1999057489405166371",
               "1774706614773153792",
-              "1645543270934585344"
+              "2078455181583323694",
+              "1774698027325984768",
+              "1645543270934585344",
+              "1661118140431081472"
             ],
             "is_like": false,
-            "like_count": 213,
-            "comment_count": 0,
+            "like_count": 236,
+            "comment_count": 1,
             "my_comment_count": 0,
             "is_span": true
-          }
+          },
+          "is_annotation": false
         }
       ]
     },
@@ -901,18 +1133,43 @@
           "end_index": 55,
           "seg_info": {
             "seg_ids": [
+              "2081539867763275742",
+              "2084929697281065657",
               "1645809582067990528",
+              "2079839128082968620",
+              "2081531108768870719",
+              "1645884118553677824",
+              "2079378752119874380",
+              "2088735518477522919",
+              "2043096942239012537",
+              "2085743568312874667",
+              "2081524936716436768",
               "1742938333406216192",
+              "2078540062204211468",
+              "2078248795670853349",
+              "2047483066583717368",
+              "2078428023418778979",
+              "2081747783330149017",
+              "1696673175365111808",
               "1783423758180155392",
+              "1820896037960822784",
+              "2078122690632738268",
+              "1998131290541674862",
+              "1998334145919730115",
+              "1999057489405166371",
               "1774706614773153792",
-              "1645543270934585344"
+              "2078455181583323694",
+              "1774698027325984768",
+              "1645543270934585344",
+              "1661118140431081472"
             ],
             "is_like": false,
-            "like_count": 213,
-            "comment_count": 0,
+            "like_count": 236,
+            "comment_count": 1,
             "my_comment_count": 0,
             "is_span": true
-          }
+          },
+          "is_annotation": false
         }
       ]
     },
@@ -925,18 +1182,43 @@
           "end_index": 21,
           "seg_info": {
             "seg_ids": [
+              "2081539867763275742",
+              "2084929697281065657",
               "1645809582067990528",
+              "2079839128082968620",
+              "2081531108768870719",
+              "1645884118553677824",
+              "2079378752119874380",
+              "2088735518477522919",
+              "2043096942239012537",
+              "2085743568312874667",
+              "2081524936716436768",
               "1742938333406216192",
+              "2078540062204211468",
+              "2078248795670853349",
+              "2047483066583717368",
+              "2078428023418778979",
+              "2081747783330149017",
+              "1696673175365111808",
               "1783423758180155392",
+              "1820896037960822784",
+              "2078122690632738268",
+              "1998131290541674862",
+              "1998334145919730115",
+              "1999057489405166371",
               "1774706614773153792",
-              "1645543270934585344"
+              "2078455181583323694",
+              "1774698027325984768",
+              "1645543270934585344",
+              "1661118140431081472"
             ],
             "is_like": false,
-            "like_count": 213,
-            "comment_count": 0,
+            "like_count": 236,
+            "comment_count": 1,
             "my_comment_count": 0,
             "is_span": true
-          }
+          },
+          "is_annotation": false
         }
       ]
     },
@@ -949,18 +1231,43 @@
           "end_index": 42,
           "seg_info": {
             "seg_ids": [
+              "2081539867763275742",
+              "2084929697281065657",
               "1645809582067990528",
+              "2079839128082968620",
+              "2081531108768870719",
+              "1645884118553677824",
+              "2079378752119874380",
+              "2088735518477522919",
+              "2043096942239012537",
+              "2085743568312874667",
+              "2081524936716436768",
               "1742938333406216192",
+              "2078540062204211468",
+              "2078248795670853349",
+              "2047483066583717368",
+              "2078428023418778979",
+              "2081747783330149017",
+              "1696673175365111808",
               "1783423758180155392",
+              "1820896037960822784",
+              "2078122690632738268",
+              "1998131290541674862",
+              "1998334145919730115",
+              "1999057489405166371",
               "1774706614773153792",
-              "1645543270934585344"
+              "2078455181583323694",
+              "1774698027325984768",
+              "1645543270934585344",
+              "1661118140431081472"
             ],
             "is_like": false,
-            "like_count": 213,
-            "comment_count": 0,
+            "like_count": 236,
+            "comment_count": 1,
             "my_comment_count": 0,
             "is_span": true
-          }
+          },
+          "is_annotation": false
         }
       ]
     },
@@ -973,14 +1280,15 @@
           "end_index": 197,
           "seg_info": {
             "seg_ids": [
-              "1645809742973939712"
+              "1998356216825521436"
             ],
             "is_like": false,
-            "like_count": 130,
+            "like_count": 139,
             "comment_count": 0,
             "my_comment_count": 0,
             "is_span": false
-          }
+          },
+          "is_annotation": false
         }
       ]
     },
@@ -993,14 +1301,15 @@
           "end_index": 115,
           "seg_info": {
             "seg_ids": [
-              "1646168635587579904"
+              "2085743723967668368"
             ],
             "is_like": false,
-            "like_count": 126,
-            "comment_count": 0,
+            "like_count": 138,
+            "comment_count": 1,
             "my_comment_count": 0,
             "is_span": false
-          }
+          },
+          "is_annotation": false
         }
       ]
     },
@@ -1013,14 +1322,24 @@
           "end_index": 21,
           "seg_info": {
             "seg_ids": [
-              "1645730862116470784"
+              "1998209371461673779",
+              "2079839306311644455",
+              "1645730862116470784",
+              "2056858409253729853",
+              "2083958570563921006",
+              "2047483115203982919",
+              "2084929769892737456",
+              "2081747911155701146",
+              "2079378878758384226",
+              "2078122882014655649"
             ],
             "is_like": false,
-            "like_count": 84,
-            "comment_count": 0,
+            "like_count": 92,
+            "comment_count": 1,
             "my_comment_count": 0,
             "is_span": true
-          }
+          },
+          "is_annotation": false
         }
       ]
     },
@@ -1033,14 +1352,24 @@
           "end_index": 24,
           "seg_info": {
             "seg_ids": [
-              "1645730862116470784"
+              "1998209371461673779",
+              "2079839306311644455",
+              "1645730862116470784",
+              "2056858409253729853",
+              "2083958570563921006",
+              "2047483115203982919",
+              "2084929769892737456",
+              "2081747911155701146",
+              "2079378878758384226",
+              "2078122882014655649"
             ],
             "is_like": false,
-            "like_count": 84,
-            "comment_count": 0,
+            "like_count": 92,
+            "comment_count": 1,
             "my_comment_count": 0,
             "is_span": true
-          }
+          },
+          "is_annotation": false
         }
       ]
     },
@@ -1053,14 +1382,29 @@
           "end_index": 16,
           "seg_info": {
             "seg_ids": [
-              "1647515850889474048"
+              "2085743760571478994",
+              "2079930169234548235",
+              "2047483133931664375",
+              "2079839343863140933",
+              "2000905253869098420",
+              "1998168524095521937",
+              "1999843097564161908",
+              "1999057703478260392",
+              "2081531608298005063",
+              "1647515850889474048",
+              "2078123629016097431",
+              "2082636009150361661",
+              "2079378913474752759",
+              "2078122929095696654",
+              "2084929787181715561"
             ],
             "is_like": false,
-            "like_count": 67,
+            "like_count": 82,
             "comment_count": 0,
             "my_comment_count": 0,
             "is_span": true
-          }
+          },
+          "is_annotation": false
         }
       ]
     },
@@ -1073,14 +1417,29 @@
           "end_index": 16,
           "seg_info": {
             "seg_ids": [
-              "1647515850889474048"
+              "2085743760571478994",
+              "2079930169234548235",
+              "2047483133931664375",
+              "2079839343863140933",
+              "2000905253869098420",
+              "1998168524095521937",
+              "1999843097564161908",
+              "1999057703478260392",
+              "2081531608298005063",
+              "1647515850889474048",
+              "2078123629016097431",
+              "2082636009150361661",
+              "2079378913474752759",
+              "2078122929095696654",
+              "2084929787181715561"
             ],
             "is_like": false,
-            "like_count": 67,
+            "like_count": 82,
             "comment_count": 0,
             "my_comment_count": 0,
             "is_span": true
-          }
+          },
+          "is_annotation": false
         }
       ]
     },
@@ -1093,14 +1452,31 @@
           "end_index": 29,
           "seg_info": {
             "seg_ids": [
-              "1646168059307130881"
+              "2047483174196868004",
+              "2081747946501158651",
+              "2081531619148670073",
+              "2085743838027592678",
+              "1998209261478630324",
+              "2078123789720863041",
+              "2029163052365260484",
+              "2084929810325837137",
+              "2041948071379080886",
+              "1648355534804774913",
+              "1646168059307130881",
+              "1742806107905458176",
+              "1998334667871511441",
+              "2078122945998857608",
+              "1998131415095719648",
+              "1998168542206525937",
+              "1647240652168708096"
             ],
             "is_like": false,
-            "like_count": 62,
+            "like_count": 78,
             "comment_count": 0,
             "my_comment_count": 0,
             "is_span": true
-          }
+          },
+          "is_annotation": false
         }
       ]
     },
@@ -1113,14 +1489,31 @@
           "end_index": 36,
           "seg_info": {
             "seg_ids": [
-              "1646168059307130881"
+              "2047483174196868004",
+              "2081747946501158651",
+              "2081531619148670073",
+              "2085743838027592678",
+              "1998209261478630324",
+              "2078123789720863041",
+              "2029163052365260484",
+              "2084929810325837137",
+              "2041948071379080886",
+              "1648355534804774913",
+              "1646168059307130881",
+              "1742806107905458176",
+              "1998334667871511441",
+              "2078122945998857608",
+              "1998131415095719648",
+              "1998168542206525937",
+              "1647240652168708096"
             ],
             "is_like": false,
-            "like_count": 62,
+            "like_count": 78,
             "comment_count": 0,
             "my_comment_count": 0,
             "is_span": true
-          }
+          },
+          "is_annotation": false
         }
       ]
     },
@@ -1133,14 +1526,31 @@
           "end_index": 33,
           "seg_info": {
             "seg_ids": [
-              "1646168059307130881"
+              "2047483174196868004",
+              "2081747946501158651",
+              "2081531619148670073",
+              "2085743838027592678",
+              "1998209261478630324",
+              "2078123789720863041",
+              "2029163052365260484",
+              "2084929810325837137",
+              "2041948071379080886",
+              "1648355534804774913",
+              "1646168059307130881",
+              "1742806107905458176",
+              "1998334667871511441",
+              "2078122945998857608",
+              "1998131415095719648",
+              "1998168542206525937",
+              "1647240652168708096"
             ],
             "is_like": false,
-            "like_count": 62,
+            "like_count": 78,
             "comment_count": 0,
             "my_comment_count": 0,
             "is_span": true
-          }
+          },
+          "is_annotation": false
         }
       ]
     },
@@ -1153,14 +1563,31 @@
           "end_index": 53,
           "seg_info": {
             "seg_ids": [
-              "1646168059307130881"
+              "2047483174196868004",
+              "2081747946501158651",
+              "2081531619148670073",
+              "2085743838027592678",
+              "1998209261478630324",
+              "2078123789720863041",
+              "2029163052365260484",
+              "2084929810325837137",
+              "2041948071379080886",
+              "1648355534804774913",
+              "1646168059307130881",
+              "1742806107905458176",
+              "1998334667871511441",
+              "2078122945998857608",
+              "1998131415095719648",
+              "1998168542206525937",
+              "1647240652168708096"
             ],
             "is_like": false,
-            "like_count": 62,
+            "like_count": 78,
             "comment_count": 0,
             "my_comment_count": 0,
             "is_span": true
-          }
+          },
+          "is_annotation": false
         }
       ]
     },
@@ -1169,18 +1596,139 @@
       "text": "某日，一苏北学校年级主任召开年级大会：“同学们！我们要继续学衡水，大家加油！”一个学生代表站起说：“我们保证永不请病假！”年级主任大悦，继续说：“再过些时日，大家会更紧张，也许会有人作业写不完！”学生代表又说：“我们可延长时间写作业！”年级主任有些感动：“随时间发展，大概会有人一天只能睡5小时。”学生回答：“没关系，我们这个年纪睡不着觉。”年级主任热泪盈眶。这时，一个没被安排说话的学生站起来喊：“我们不要放周假月假了！”年级主任狂奔下演讲台，牢牢握住该学生的手说：“我……我该该我该怎么说呢，您为什么这么自觉？”学生露出坏笑，声音扭曲的说：“我……我国际部的。”",
       "marks": [
         {
-          "start_index": 272,
+          "start_index": 258,
           "end_index": 283,
           "seg_info": {
             "seg_ids": [
-              "1662152664518389760"
+              "2081531694033680104"
             ],
             "is_like": false,
-            "like_count": 91,
+            "like_count": 108,
             "comment_count": 0,
             "my_comment_count": 0,
             "is_span": false
-          }
+          },
+          "is_annotation": false
+        }
+      ]
+    },
+    {
+      "pid": "dLkAbUQx",
+      "text": "衡水校长问他的儿子：“在美国，有多少罪犯？”",
+      "marks": [
+        {
+          "start_index": 0,
+          "end_index": 22,
+          "seg_info": {
+            "seg_ids": [
+              "2047483224092305243",
+              "1649728531860025344",
+              "2085743913629906202",
+              "2078092066865919411",
+              "2081748019184144641",
+              "2081531706633466285",
+              "2078565180535993516",
+              "1998168617842415452",
+              "2078123010008134519",
+              "1783467871092891648"
+            ],
+            "is_like": false,
+            "like_count": 10,
+            "comment_count": 0,
+            "my_comment_count": 0,
+            "is_span": true
+          },
+          "is_annotation": false
+        }
+      ]
+    },
+    {
+      "pid": "KqtbECP5",
+      "text": "他儿子回答说：“好像是两百多万。”",
+      "marks": [
+        {
+          "start_index": 0,
+          "end_index": 17,
+          "seg_info": {
+            "seg_ids": [
+              "2047483224092305243",
+              "1649728531860025344",
+              "2085743913629906202",
+              "2078092066865919411",
+              "2081748019184144641",
+              "2081531706633466285",
+              "2078565180535993516",
+              "1998168617842415452",
+              "2078123010008134519",
+              "1783467871092891648"
+            ],
+            "is_like": false,
+            "like_count": 10,
+            "comment_count": 0,
+            "my_comment_count": 0,
+            "is_span": true
+          },
+          "is_annotation": false
+        }
+      ]
+    },
+    {
+      "pid": "pXwUr8z5",
+      "text": "衡水校长说：“哦，河北差不多也是。”",
+      "marks": [
+        {
+          "start_index": 0,
+          "end_index": 18,
+          "seg_info": {
+            "seg_ids": [
+              "2047483224092305243",
+              "1649728531860025344",
+              "2085743913629906202",
+              "2078092066865919411",
+              "2081748019184144641",
+              "2081531706633466285",
+              "2078565180535993516",
+              "1998168617842415452",
+              "2078123010008134519",
+              "1783467871092891648"
+            ],
+            "is_like": false,
+            "like_count": 10,
+            "comment_count": 0,
+            "my_comment_count": 0,
+            "is_span": true
+          },
+          "is_annotation": false
+        }
+      ]
+    },
+    {
+      "pid": "bSuVp85U",
+      "text": "（注：河北高中生差不多两百多万。）",
+      "marks": [
+        {
+          "start_index": 0,
+          "end_index": 17,
+          "seg_info": {
+            "seg_ids": [
+              "2047483224092305243",
+              "1649728531860025344",
+              "2085743913629906202",
+              "2078092066865919411",
+              "2081748019184144641",
+              "2081531706633466285",
+              "2078565180535993516",
+              "1998168617842415452",
+              "2078123010008134519",
+              "1783467871092891648"
+            ],
+            "is_like": false,
+            "like_count": 10,
+            "comment_count": 0,
+            "my_comment_count": 0,
+            "is_span": true
+          },
+          "is_annotation": false
         }
       ]
     },
@@ -1193,14 +1741,27 @@
           "end_index": 12,
           "seg_info": {
             "seg_ids": [
-              "1645449531285311488"
+              "1645449531285311488",
+              "2078443333291192325",
+              "2056873372278173699",
+              "2073410903052128870",
+              "2078193817451348527",
+              "2081748031796467198",
+              "2085743941241008669",
+              "2079696127704707546",
+              "2081531719329628698",
+              "2082636177627207579",
+              "1775107584422629376",
+              "1998335141081273958",
+              "2078123019348792664"
             ],
             "is_like": false,
-            "like_count": 199,
+            "like_count": 211,
             "comment_count": 0,
             "my_comment_count": 0,
             "is_span": true
-          }
+          },
+          "is_annotation": false
         }
       ]
     },
@@ -1213,14 +1774,27 @@
           "end_index": 3,
           "seg_info": {
             "seg_ids": [
-              "1645449531285311488"
+              "1645449531285311488",
+              "2078443333291192325",
+              "2056873372278173699",
+              "2073410903052128870",
+              "2078193817451348527",
+              "2081748031796467198",
+              "2085743941241008669",
+              "2079696127704707546",
+              "2081531719329628698",
+              "2082636177627207579",
+              "1775107584422629376",
+              "1998335141081273958",
+              "2078123019348792664"
             ],
             "is_like": false,
-            "like_count": 199,
+            "like_count": 211,
             "comment_count": 0,
             "my_comment_count": 0,
             "is_span": true
-          }
+          },
+          "is_annotation": false
         }
       ]
     },
@@ -1233,14 +1807,27 @@
           "end_index": 12,
           "seg_info": {
             "seg_ids": [
-              "1645449531285311488"
+              "1645449531285311488",
+              "2078443333291192325",
+              "2056873372278173699",
+              "2073410903052128870",
+              "2078193817451348527",
+              "2081748031796467198",
+              "2085743941241008669",
+              "2079696127704707546",
+              "2081531719329628698",
+              "2082636177627207579",
+              "1775107584422629376",
+              "1998335141081273958",
+              "2078123019348792664"
             ],
             "is_like": false,
-            "like_count": 199,
+            "like_count": 211,
             "comment_count": 0,
             "my_comment_count": 0,
             "is_span": true
-          }
+          },
+          "is_annotation": false
         }
       ]
     },
@@ -1253,14 +1840,177 @@
           "end_index": 12,
           "seg_info": {
             "seg_ids": [
-              "1645449531285311488"
+              "1645449531285311488",
+              "2078443333291192325",
+              "2056873372278173699",
+              "2073410903052128870",
+              "2078193817451348527",
+              "2081748031796467198",
+              "2085743941241008669",
+              "2079696127704707546",
+              "2081531719329628698",
+              "2082636177627207579",
+              "1775107584422629376",
+              "1998335141081273958",
+              "2078123019348792664"
             ],
             "is_like": false,
-            "like_count": 199,
+            "like_count": 211,
             "comment_count": 0,
             "my_comment_count": 0,
             "is_span": true
-          }
+          },
+          "is_annotation": false
+        }
+      ]
+    },
+    {
+      "pid": "EbSBgOHA",
+      "text": "谁能让学生不用吃饭睡觉，一直做题呢？苏北校长能够办到。",
+      "marks": [
+        {
+          "start_index": 0,
+          "end_index": 27,
+          "seg_info": {
+            "seg_ids": [
+              "2079839583852819125",
+              "2084929921349056077",
+              "2047483285807293182",
+              "1756763814308397056",
+              "2081748062553248965",
+              "2078126745891481577",
+              "2081531753840244292",
+              "2078208768421139818",
+              "1697357950858002432",
+              "2078123034410538954"
+            ],
+            "is_like": false,
+            "like_count": 10,
+            "comment_count": 0,
+            "my_comment_count": 0,
+            "is_span": true
+          },
+          "is_annotation": false
+        }
+      ]
+    },
+    {
+      "pid": "S7ZLITMO",
+      "text": "第一步：抓一个ChatGPT，让GPT在强烈的prompt攻击下承认自己是苏北学生。",
+      "marks": [
+        {
+          "start_index": 0,
+          "end_index": 42,
+          "seg_info": {
+            "seg_ids": [
+              "2079839583852819125",
+              "2084929921349056077",
+              "2047483285807293182",
+              "1756763814308397056",
+              "2081748062553248965",
+              "2078126745891481577",
+              "2081531753840244292",
+              "2078208768421139818",
+              "1697357950858002432",
+              "2078123034410538954"
+            ],
+            "is_like": false,
+            "like_count": 10,
+            "comment_count": 0,
+            "my_comment_count": 0,
+            "is_span": true
+          },
+          "is_annotation": false
+        }
+      ]
+    },
+    {
+      "pid": "D0w6clNb",
+      "text": "第二步：公布计划：采购一种能让学生不用吃饭睡觉的药片，向家长收钱。实际上并不采购。",
+      "marks": [
+        {
+          "start_index": 0,
+          "end_index": 41,
+          "seg_info": {
+            "seg_ids": [
+              "2079839583852819125",
+              "2084929921349056077",
+              "2047483285807293182",
+              "1756763814308397056",
+              "2081748062553248965",
+              "2078126745891481577",
+              "2081531753840244292",
+              "2078208768421139818",
+              "1697357950858002432",
+              "2078123034410538954"
+            ],
+            "is_like": false,
+            "like_count": 10,
+            "comment_count": 0,
+            "my_comment_count": 0,
+            "is_span": true
+          },
+          "is_annotation": false
+        }
+      ]
+    },
+    {
+      "pid": "5CKqzO8M",
+      "text": "第三步：收买一部分学生，证明学生已经不用吃饭睡觉了。",
+      "marks": [
+        {
+          "start_index": 0,
+          "end_index": 26,
+          "seg_info": {
+            "seg_ids": [
+              "2079839583852819125",
+              "2084929921349056077",
+              "2047483285807293182",
+              "1756763814308397056",
+              "2081748062553248965",
+              "2078126745891481577",
+              "2081531753840244292",
+              "2078208768421139818",
+              "1697357950858002432",
+              "2078123034410538954"
+            ],
+            "is_like": false,
+            "like_count": 10,
+            "comment_count": 0,
+            "my_comment_count": 0,
+            "is_span": true
+          },
+          "is_annotation": false
+        }
+      ]
+    },
+    {
+      "pid": "WzTJRc43",
+      "text": "第四步：利用微信公众号反复强调“GPT是做题家”这一理论，以防后患。",
+      "marks": [
+        {
+          "start_index": 0,
+          "end_index": 34,
+          "seg_info": {
+            "seg_ids": [
+              "2079839583852819125",
+              "2084929921349056077",
+              "2047483285807293182",
+              "1756763814308397056",
+              "2081748062553248965",
+              "2078126745891481577",
+              "2081531753840244292",
+              "2078208768421139818",
+              "1697357950858002432",
+              "2078123034410538954"
+            ],
+            "is_like": false,
+            "like_count": 10,
+            "comment_count": 0,
+            "my_comment_count": 0,
+            "is_span": true
+          },
+          "is_annotation": false
         }
       ]
     }
@@ -1268,5 +2018,5 @@
   "allow_segment_interaction": 1,
   "is_navigator": false,
   "navigator_vote": false,
-  "vote_next_step": "unvote"
+  "vote_next_step": "vote"
 }

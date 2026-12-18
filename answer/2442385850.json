@@ -2,8 +2,8 @@
   "allow_segment_interaction": 1,
   "answer_type": "normal",
   "author": {
-    "avatar_url": "https://picx.zhimg.com/v2-d571786b77078321f5f6ef92f4967877_l.jpg?source=2c26e567",
-    "avatar_url_template": "https://picx.zhimg.com/v2-d571786b77078321f5f6ef92f4967877.jpg?source=2c26e567",
+    "avatar_url": "https://picx.zhimg.com/v2-9796ebe52ff0c65c579f5fd38297bab8_l.jpg?source=2c26e567",
+    "avatar_url_template": "https://pic1.zhimg.com/v2-9796ebe52ff0c65c579f5fd38297bab8.jpg?source=2c26e567",
     "badge": [
       {
         "description": "信息技术行业 算法工程师",
@@ -15,18 +15,18 @@
       "detail_badges": [
         {
           "badge_status": "passed",
-          "description": "知势榜教育校园领域影响力榜答主",
+          "description": "知势榜教育校园领域影响力榜上榜答主",
           "detail_type": "super_activity",
           "icon": "https://picx.zhimg.com/v2-4a07bc69c4bb04444721f35b32125c75_l.png?source=32738c0c",
-          "night_icon": "https://picx.zhimg.com/v2-4a07bc69c4bb04444721f35b32125c75_l.png?source=32738c0c",
+          "night_icon": "https://pica.zhimg.com/v2-4a07bc69c4bb04444721f35b32125c75_l.png?source=32738c0c",
           "sources": [
             {
               "avatar_path": "",
               "avatar_url": "",
               "description": "",
-              "id": "27",
-              "name": "知势榜8月",
-              "priority": 27,
+              "id": "31",
+              "name": "知势榜10月",
+              "priority": 31,
               "token": "",
               "type": "content_potential_category",
               "url": ""
@@ -40,7 +40,7 @@
           "badge_status": "passed",
           "description": "信息技术行业 算法工程师",
           "detail_type": "identity_people",
-          "icon": "https://pica.zhimg.com/v2-2ddc5cc683982648f6f123616fb4ec09_l.png?source=32738c0c",
+          "icon": "https://picx.zhimg.com/v2-2ddc5cc683982648f6f123616fb4ec09_l.png?source=32738c0c",
           "night_icon": "https://picx.zhimg.com/v2-2ddc5cc683982648f6f123616fb4ec09_l.png?source=32738c0c",
           "sources": [],
           "title": "已认证的个人",
@@ -52,7 +52,7 @@
       "merged_badges": [
         {
           "badge_status": "passed",
-          "description": "知势榜教育校园领域影响力榜答主",
+          "description": "知势榜教育校园领域影响力榜上榜答主",
           "detail_type": "best",
           "icon": "",
           "night_icon": "",
@@ -73,8 +73,8 @@
           "url": "https://zhuanlan.zhihu.com/p/96956163"
         }
       ],
-      "night_icon": "https://pic1.zhimg.com/v2-27bfcba90e66db79ce8768ab807e017e_l.png?source=32738c0c",
-      "title": "知势榜教育校园领域影响力榜答主"
+      "night_icon": "https://picx.zhimg.com/v2-27bfcba90e66db79ce8768ab807e017e_l.png?source=32738c0c",
+      "title": "知势榜教育校园领域影响力榜上榜答主"
     },
     "gender": -1,
     "headline": "学校≠教育≠技能；文凭溢价=80%信号传递+20%人力资本",
@@ -104,13 +104,12 @@
   "force_login_when_click_read_more": false,
   "id": "2442385850",
   "is_collapsed": false,
-  "is_contain_ai_content": false,
   "is_copyable": true,
   "is_jump_native": false,
   "link_card_info": {
-    "https://www.zhihu.com/collection/644178050": "{\"card_type\":\"card_1\",\"display\":{\"title\":\"教育问题\",\"card_open_url\":\"https://www.zhihu.com/collection/644178050\",\"desc\":\"972 关注 · 1.8 万浏览 \\u003ca class=\\\"tag type_a\\\"\\u003e收藏夹\\u003c/a\\u003e\",\"content\":\"收录 366 个内容\",\"image\":{\"image_url\":\"https://pic1.zhimg.com/v2-b2918ef3f9c19572ba524ac59316a917_r.jpg?source=2c26e567\",\"ratio\":1,\"is_video\":false},\"bg_type\":\"dark\"},\"source\":{\"content_type\":\"COLLECTION\",\"content_id\":\"644178050\"},\"za_data\":{\"attach_info\":\"\"}}",
-    "https://zhuanlan.zhihu.com/p/426177682": "{\"card_type\":\"card_1\",\"display\":{\"title\":\"慢性压力\",\"card_open_url\":\"https://zhuanlan.zhihu.com/p/426177682\",\"desc\":\"54 赞同 · 4 评论 \\u003ca class=\\\"tag type_a\\\"\\u003e文章\\u003c/a\\u003e\",\"content\":\"\\u003ca class=\\\"text normal/bold\\\" data-color=\\\"#444444\\\" data-night-color=\\\"#D3D3D3\\\"\\u003eThoughts Memo:\\u003c/a\\u003e 慢性压力是难以摆脱的压力。如果你忧心忡忡地入睡，又同样忧心忡忡地醒来，那就是慢性压力。如果压力剧烈而短暂，我们称之为急性压力 [1]。急性压力的危害要小得多，甚至可能是有益的。赋予你额外行动动力的压力被称为良性压力。对孩子来说，日托 [2]和学校 [3]是慢性压力的主要来源，会阻碍他们的成长。在激素水平上， 慢性压力与急性压力的区别在于起主导作用的激素是皮质醇（而不是主导战斗或逃跑反应的荷尔蒙：肾上腺素）。这也…\",\"image\":{\"image_url\":\"https://picx.zhimg.com/v2-bc1b6e9f45b7894f43f3f2d825a515fd_r.jpg?source=172ae18b\",\"ratio\":1,\"is_video\":false},\"bg_type\":\"dark\"},\"source\":{\"content_type\":\"ARTICLE\",\"content_id\":\"426177682\"},\"za_data\":{\"attach_info\":\"\"}}",
-    "https://zhuanlan.zhihu.com/p/73207325": "{\"card_type\":\"card_1\",\"display\":{\"title\":\"18 抗压韧性\",\"card_open_url\":\"https://zhuanlan.zhihu.com/p/73207325\",\"desc\":\"84 赞同 · 2 评论 \\u003ca class=\\\"tag type_a\\\"\\u003e文章\\u003c/a\\u003e\",\"content\":\"\\u003ca class=\\\"text normal/bold\\\" data-color=\\\"#444444\\\" data-night-color=\\\"#D3D3D3\\\"\\u003eThoughts Memo:\\u003c/a\\u003e 18.1 有益压力与有害压力尽管科学家们不断强调压力对大脑的破坏性影响，但「无压力育儿」的理念却在社交媒体上备受嘲讽。这种混淆源于人们未能区分不同形式的压力。 年幼的孩子被送进托儿所时所遭受的 分离焦虑 ，就是一种极度有害的压力。另一方面，足球场上受的伤，则可能被视为荣誉的象征，一种能锻炼韧性的有益压力。有害的压力会导致脑细胞损失，而有益的压力，理论上则可能产生相反的效果。 亲密育儿法 常被嘲笑为「无压力育…\",\"image\":{\"image_url\":\"https://pica.zhimg.com/v2-5a09ca6660b9eed4ef582a8a2f2aff8c_r.jpg?source=172ae18b\",\"ratio\":1,\"is_video\":false},\"bg_type\":\"dark\"},\"source\":{\"content_type\":\"ARTICLE\",\"content_id\":\"73207325\"},\"za_data\":{\"attach_info\":\"\"}}"
+    "https://www.zhihu.com/collection/644178050": "{\"card_type\":\"card_1\",\"display\":{\"title\":\"教育问题\",\"card_open_url\":\"https://www.zhihu.com/collection/644178050\",\"desc\":\"981 关注 · 1.9 万浏览 \\u003ca class=\\\"tag type_a\\\"\\u003e收藏夹\\u003c/a\\u003e\",\"content\":\"收录 379 个内容\",\"image\":{\"image_url\":\"https://picx.zhimg.com/v2-b2918ef3f9c19572ba524ac59316a917_r.jpg?source=2c26e567\",\"ratio\":1,\"is_video\":false},\"bg_type\":\"dark\"},\"source\":{\"content_type\":\"COLLECTION\",\"content_id\":\"644178050\"},\"za_data\":{\"attach_info\":\"\"}}",
+    "https://zhuanlan.zhihu.com/p/426177682": "{\"card_type\":\"card_1\",\"display\":{\"title\":\"慢性压力\",\"card_open_url\":\"https://zhuanlan.zhihu.com/p/426177682\",\"desc\":\"58 赞同 · 4 评论 \\u003ca class=\\\"tag type_a\\\"\\u003e文章\\u003c/a\\u003e\",\"content\":\"\\u003ca class=\\\"text normal/bold\\\" data-color=\\\"#444444\\\" data-night-color=\\\"#D3D3D3\\\"\\u003eThoughts Memo:\\u003c/a\\u003e 慢性压力是难以摆脱的压力。如果你忧心忡忡地入睡，又同样忧心忡忡地醒来，那就是慢性压力。如果压力剧烈而短暂，我们称之为急性压力 [1]。急性压力的危害要小得多，甚至可能是有益的。赋予你额外行动动力的压力被称为良性压力。对孩子来说，日托 [2]和学校 [3][4]是慢性压力的主要来源，会阻碍他们的成长。在激素水平上， 慢性压力与急性压力的区别在于起主导作用的激素是皮质醇（而不是主导战斗或逃跑反应的荷尔蒙：肾上腺素）。…\",\"image\":{\"image_url\":\"https://picx.zhimg.com/v2-bc1b6e9f45b7894f43f3f2d825a515fd_r.jpg?source=172ae18b\",\"ratio\":1,\"is_video\":false},\"bg_type\":\"dark\"},\"source\":{\"content_type\":\"ARTICLE\",\"content_id\":\"426177682\"},\"za_data\":{\"attach_info\":\"\"}}",
+    "https://zhuanlan.zhihu.com/p/73207325": "{\"card_type\":\"card_1\",\"display\":{\"title\":\"18 抗压韧性\",\"card_open_url\":\"https://zhuanlan.zhihu.com/p/73207325\",\"desc\":\"88 赞同 · 2 评论 \\u003ca class=\\\"tag type_a\\\"\\u003e文章\\u003c/a\\u003e\",\"content\":\"\\u003ca class=\\\"text normal/bold\\\" data-color=\\\"#444444\\\" data-night-color=\\\"#D3D3D3\\\"\\u003eThoughts Memo:\\u003c/a\\u003e 18.1 有益压力与有害压力尽管科学家们不断强调压力对大脑的破坏性影响，但「无压力育儿」的理念却在社交媒体上备受嘲讽。这种混淆源于人们未能区分不同形式的压力。 年幼的孩子被送进托儿所时所遭受的 分离焦虑 ，就是一种极度有害的压力。另一方面，足球场上受的伤，则可能被视为荣誉的象征，一种能锻炼韧性的有益压力。有害的压力会导致脑细胞损失，而有益的压力，理论上则可能产生相反的效果。 亲密育儿法 常被嘲笑为「无压力育…\",\"image\":{\"image_url\":\"https://picx.zhimg.com/v2-5a09ca6660b9eed4ef582a8a2f2aff8c_r.jpg?source=172ae18b\",\"ratio\":1,\"is_video\":false},\"bg_type\":\"dark\"},\"source\":{\"content_type\":\"ARTICLE\",\"content_id\":\"73207325\"},\"za_data\":{\"attach_info\":\"\"}}"
   },
   "podcast_audio_enter": {
     "action_url": "zhihu://podcast/audio_player/0?contentId=2442385850&contentType=answer&subType=&entrance=detail_page",
